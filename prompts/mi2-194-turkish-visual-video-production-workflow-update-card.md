@@ -1,0 +1,42 @@
+# Turkish Visual & Video Production Workflow Update Card
+
+> **ID**: `mi2-194` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `3:4` · **Date**: `2026-12-17` · **Author**: [@tekno_pusulatr](https://x.com/tekno_pusulatr/status/2133488953189634419)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-194-turkish-visual-video-production-workflow-update-card) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-194-turkish-visual-video-production-workflow-update-card) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/tekno_pusulatr/status/2133488953189634419)
+
+<a href="https://x.com/tekno_pusulatr/status/2133488953189634419"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-194-tekno_pusulatr-5b32eed142b3.webp" alt="Turkish Visual &amp; Video Production Workflow Update Card" width="100%" /></a>
+
+## Technical Notes
+
+Verified X creator sighting (2026-12-17, Image -> Video Workflow) reproducible on BeatAPI `muse-image-2` at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Supports 1-10 `images` for multi-reference editing at $0 surcharge; failed tasks refund reserved credits.
+
+## Reproducible Prompt
+
+~~~~text
+High-resolution 3:4 Muse Image 2 generation inspired by 'Turkish Visual & Video Production Workflow Update Card': vertical 3:4 clean Turkish tech-briefing visual summarizing synchronized audio clips and upgraded photo generation, rendered with balanced studio tonal depth, razor-sharp surface texture, and cohesive composition.
+~~~~
+
+## Source Post Summary
+
+> Turkish technology brief introducing Muse Video 2 and Muse Image 2 for modern visual and video workflows.
+
+— [@tekno_pusulatr on X](https://x.com/tekno_pusulatr/status/2133488953189634419), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference editing: add `"images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Note the field name is `images`, not `reference_images`.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/images/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-image-2",
+  "prompt": "High-resolution 3:4 Muse Image 2 generation inspired by '"'"'Turkish Visual & Video Production Workflow Update Card'"'"': vertical 3:4 clean Turkish tech-briefing visual summarizing synchronized audio clips and upgraded photo generation, rendered with balanced studio tonal depth, razor-sharp surface texture, and cohesive composition.",
+  "aspect_ratio": "3:4"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 5s). For `muse-image-2` (per-image billing at `$0.008/image` flat), a failed task receives a 100% refund of that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).

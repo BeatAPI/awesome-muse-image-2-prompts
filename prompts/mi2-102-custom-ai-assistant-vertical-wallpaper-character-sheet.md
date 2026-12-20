@@ -1,0 +1,42 @@
+# Custom AI Assistant Vertical Wallpaper & Character Sheet Test
+
+> **ID**: `mi2-102` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photorealism` · **Aspect Ratio**: `9:16` · **Date**: `2026-12-17` · **Author**: [@CAS34_17](https://x.com/CAS34_17/status/2133538531192758586)
+
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-102-custom-ai-assistant-vertical-wallpaper-character-sheet) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-102-custom-ai-assistant-vertical-wallpaper-character-sheet) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/CAS34_17/status/2133538531192758586)
+
+<a href="https://x.com/CAS34_17/status/2133538531192758586"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-102-cas34_17-0a7050ada526.webp" alt="Custom AI Assistant Vertical Wallpaper &amp; Character Sheet Test" width="100%" /></a>
+
+## Technical Notes
+
+Verified X creator sighting (2026-12-17, Photorealism) reproducible on BeatAPI `muse-image-2` at $0.008/image flat across all aspect ratios (20% off Meta official $0.01/image). Supports 1-10 `images` for multi-reference editing at $0 surcharge; failed tasks refund reserved credits.
+
+## Reproducible Prompt
+
+~~~~text
+High-resolution 9:16 Muse Image 2 generation inspired by 'Custom AI Assistant Vertical Wallpaper & Character Sheet Test': vertical 9:16 crisp studio character wallpaper with soft atmospheric glow, refined outfit folds, and sharp eye detail, rendered with balanced studio tonal depth, razor-sharp surface texture, and cohesive composition.
+~~~~
+
+## Source Post Summary
+
+> Japanese creator hands-on test generating a vertical assistant wallpaper and intro media in Muse Image 2 with minimal weekly quota usage.
+
+— [@CAS34_17 on X](https://x.com/CAS34_17/status/2133538531192758586), 2026-12-17
+
+## Reproduce via BeatAPI (cURL)
+
+> Optional multi-reference editing: add `"images": ["https://..."]` (1–10 public HTTPS URLs, ≤40 MB each, `$0` surcharge). Note the field name is `images`, not `reference_images`.
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/images/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+  "model": "muse-image-2",
+  "prompt": "High-resolution 9:16 Muse Image 2 generation inspired by '"'"'Custom AI Assistant Vertical Wallpaper & Character Sheet Test'"'"': vertical 9:16 crisp studio character wallpaper with soft atmospheric glow, refined outfit folds, and sharp eye detail, rendered with balanced studio tonal depth, razor-sharp surface texture, and cohesive composition.",
+  "aspect_ratio": "9:16"
+}'
+```
+
+Poll task status at `GET https://api.beatapi.io/v1/tasks/{task_id}` (default poll interval: 5s). For `muse-image-2` (per-image billing at `$0.008/image` flat), a failed task receives a 100% refund of that task's reserved amount; in chained workflows, already-succeeded steps are billed separately (reconcile final settlement via `data.usage`).
