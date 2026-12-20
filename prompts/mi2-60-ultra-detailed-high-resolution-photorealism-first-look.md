@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-60` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photorealism` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-19` · **Author**: [@ianmiles](https://x.com/ianmiles/status/2134085425291522211)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-60-ultra-detailed-high-resolution-photorealism-first-look) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-60-ultra-detailed-high-resolution-photorealism-first-look) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/ianmiles/status/2134085425291522211)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-60) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-60) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-60) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-60) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/ianmiles/status/2134085425291522211)
 
-<a href="https://x.com/ianmiles/status/2134085425291522211"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-60-ianmiles-6966ebcd4662.webp" alt="Ultra-Detailed High-Resolution Photorealism First Look" width="100%" /></a>
+<a href="https://x.com/ianmiles/status/2134085425291522211"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-60-ianmiles-6966ebcd4662.webp" alt="Ultra-Detailed High-Resolution Photorealism First Look" width="100%" /></a>
 
 ## Technical Notes
 

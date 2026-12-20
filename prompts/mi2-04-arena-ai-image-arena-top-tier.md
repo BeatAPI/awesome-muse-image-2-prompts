@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-04` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Benchmark Leaderboard` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-16` · **Author**: [@arena](https://x.com/arena/status/2133339114162512208)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-04-arena-ai-image-arena-top-tier) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-04-arena-ai-image-arena-top-tier) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/arena/status/2133339114162512208)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-04) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-04) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-04) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-04) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/arena/status/2133339114162512208)
 
-<a href="https://x.com/arena/status/2133339114162512208"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-04-arena-65574105ec82.webp" alt="Arena.ai Image Arena Top-Tier Ranking &amp; Cost Report" width="100%" /></a>
+<a href="https://x.com/arena/status/2133339114162512208"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-04-arena-65574105ec82.webp" alt="Arena.ai Image Arena Top-Tier Ranking &amp; Cost Report" width="100%" /></a>
 
 ## Technical Notes
 

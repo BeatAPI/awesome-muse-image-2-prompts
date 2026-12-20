@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-87` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photorealism` · **Aspect Ratio**: `9:16` · **Date**: `2026-12-20` · **Author**: [@misakin883](https://x.com/misakin883/status/2134472358421483655)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-87-winter-holiday-santa-cosplay-photorealism-comparison) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-87-winter-holiday-santa-cosplay-photorealism-comparison) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/misakin883/status/2134472358421483655)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-87) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-87) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-87) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-87) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/misakin883/status/2134472358421483655)
 
-<a href="https://x.com/misakin883/status/2134472358421483655"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-87-misakin883-af63a7274b62.webp" alt="Winter Holiday Santa Cosplay Photorealism Comparison" width="100%" /></a>
+<a href="https://x.com/misakin883/status/2134472358421483655"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-87-misakin883-af63a7274b62.webp" alt="Winter Holiday Santa Cosplay Photorealism Comparison" width="100%" /></a>
 
 ## Technical Notes
 

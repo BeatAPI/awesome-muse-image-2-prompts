@@ -1,10 +1,10 @@
 # Stylized Illustration Polish & Color Harmony Test
 
-> **ID**: `mi2-29` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Stylized Art` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@AI_Akari_AI](https://x.com/AI_Akari_AI/status/2133488127935426813)
+> **ID**: `mi2-29` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Stylized Art` · **Aspect Ratio**: `3:4` · **Date**: `2026-12-17` · **Author**: [@AI_Akari_AI](https://x.com/AI_Akari_AI/status/2133488127935426813)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-29-stylized-illustration-polish-color-harmony-test) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-29-stylized-illustration-polish-color-harmony-test) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/AI_Akari_AI/status/2133488127935426813)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-29) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-29) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-29) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-29) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/AI_Akari_AI/status/2133488127935426813)
 
-<a href="https://x.com/AI_Akari_AI/status/2133488127935426813"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-29-ai_akari_ai-6c59ca1dd3c6.webp" alt="Stylized Illustration Polish &amp; Color Harmony Test" width="100%" /></a>
+<a href="https://x.com/AI_Akari_AI/status/2133488127935426813"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-29-ai_akari_ai-6c59ca1dd3c6.webp" alt="Stylized Illustration Polish &amp; Color Harmony Test" width="100%" /></a>
 
 ## Technical Notes
 
@@ -35,7 +35,7 @@ curl --request POST \
   --data '{
   "model": "muse-image-2",
   "prompt": "High-craft 16:9 stylized illustration inspired by '"'"'Stylized Illustration Polish & Color Harmony Test'"'"': cohesive palette, refined brushwork, clean silhouettes, and balanced atmospheric lighting.",
-  "aspect_ratio": "16:9"
+  "aspect_ratio": "3:4"
 }'
 ```
 

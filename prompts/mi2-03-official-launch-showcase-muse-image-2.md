@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-03` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Official Launch` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-16` · **Author**: [@hjshah9](https://x.com/hjshah9/status/2133344301606441077)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-03-official-launch-showcase-muse-image-2) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-03-official-launch-showcase-muse-image-2) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/hjshah9/status/2133344301606441077)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-03) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-03) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-03) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-03) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/hjshah9/status/2133344301606441077)
 
-<a href="https://x.com/hjshah9/status/2133344301606441077"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-03-hjshah9-cd22de06ed6c.webp" alt="Official Launch Showcase: Muse Image 2 &amp; Video 2" width="100%" /></a>
+<a href="https://x.com/hjshah9/status/2133344301606441077"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-03-hjshah9-cd22de06ed6c.webp" alt="Official Launch Showcase: Muse Image 2 &amp; Video 2" width="100%" /></a>
 
 ## Technical Notes
 

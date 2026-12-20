@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-48` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `4:3` · **Date**: `2026-12-17` · **Author**: [@ApollonVisual](https://x.com/ApollonVisual/status/2133523044417110475)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-48-muse-image-2-video-2-unified-creative) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-48-muse-image-2-video-2-unified-creative) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/ApollonVisual/status/2133523044417110475)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-48) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-48) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-48) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-48) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/ApollonVisual/status/2133523044417110475)
 
-<a href="https://x.com/ApollonVisual/status/2133523044417110475"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-48-apollonvisual-81ae58031e8e.webp" alt="Muse Image 2 &amp; Video 2 Unified Creative Agent Launch Brief" width="100%" /></a>
+<a href="https://x.com/ApollonVisual/status/2133523044417110475"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-48-apollonvisual-81ae58031e8e.webp" alt="Muse Image 2 &amp; Video 2 Unified Creative Agent Launch Brief" width="100%" /></a>
 
 ## Technical Notes
 

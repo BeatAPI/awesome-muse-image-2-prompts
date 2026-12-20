@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-17` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Infographic & Text` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-16` · **Author**: [@rishabhxAi](https://x.com/rishabhxAi/status/2133334751096528979)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-17-hyper-realistic-handwritten-note-typography-test) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-17-hyper-realistic-handwritten-note-typography-test) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/rishabhxAi/status/2133334751096528979)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-17) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-17) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-17) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-17) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/rishabhxAi/status/2133334751096528979)
 
-<a href="https://x.com/rishabhxAi/status/2133334751096528979"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-17-rishabhxai-6466d24632db.webp" alt="Hyper-Realistic Handwritten Note Typography Test" width="100%" /></a>
+<a href="https://x.com/rishabhxAi/status/2133334751096528979"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-17-rishabhxai-6466d24632db.webp" alt="Hyper-Realistic Handwritten Note Typography Test" width="100%" /></a>
 
 ## Technical Notes
 

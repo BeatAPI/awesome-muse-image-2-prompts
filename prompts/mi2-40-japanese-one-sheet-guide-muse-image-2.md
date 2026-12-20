@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-40` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@_made_by_joy](https://x.com/_made_by_joy/status/2133370137608847865)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-40-japanese-one-sheet-guide-muse-image-2) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-40-japanese-one-sheet-guide-muse-image-2) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/_made_by_joy/status/2133370137608847865)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-40) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-40) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-40) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-40) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/_made_by_joy/status/2133370137608847865)
 
-<a href="https://x.com/_made_by_joy/status/2133370137608847865"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-40-_made_by_joy-93474dfebe92.webp" alt="Japanese One-Sheet Guide: Muse Image 2 &amp; Video 2 Capabilities" width="100%" /></a>
+<a href="https://x.com/_made_by_joy/status/2133370137608847865"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-40-_made_by_joy-93474dfebe92.webp" alt="Japanese One-Sheet Guide: Muse Image 2 &amp; Video 2 Capabilities" width="100%" /></a>
 
 ## Technical Notes
 

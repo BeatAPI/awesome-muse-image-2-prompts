@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-69` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `3:4` · **Date**: `2026-12-19` · **Author**: [@nusagain](https://x.com/nusagain/status/2134109210409402432)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-69-solo-creator-client-pitch-storyboard-frame-to) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-69-solo-creator-client-pitch-storyboard-frame-to) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/nusagain/status/2134109210409402432)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-69) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-69) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-69) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-69) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/nusagain/status/2134109210409402432)
 
-<a href="https://x.com/nusagain/status/2134109210409402432"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-69-nusagain-06ee5378ed4e.webp" alt="Solo Creator Client Pitch: Storyboard Frame to Synced Video" width="100%" /></a>
+<a href="https://x.com/nusagain/status/2134109210409402432"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-69-nusagain-06ee5378ed4e.webp" alt="Solo Creator Client Pitch: Storyboard Frame to Synced Video" width="100%" /></a>
 
 ## Technical Notes
 

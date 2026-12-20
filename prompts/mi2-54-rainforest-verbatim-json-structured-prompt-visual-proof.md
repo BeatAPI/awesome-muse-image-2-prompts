@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-54` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Infographic & Text` · **Aspect Ratio**: `3:4` · **Date**: `2026-12-20` · **Author**: [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134535703241638097)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-54-rainforest-verbatim-json-structured-prompt-visual-proof) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-54-rainforest-verbatim-json-structured-prompt-visual-proof) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/SSGREAPER_/status/2134535703241638097)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-54) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-54) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-54) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-54) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/SSGREAPER_/status/2134535703241638097)
 
-<a href="https://x.com/SSGREAPER_/status/2134535703241638097"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-54-ssgreaper_-e49b1046a90c.webp" alt="Rainforest Verbatim-JSON Structured Prompt Visual Proof" width="100%" /></a>
+<a href="https://x.com/SSGREAPER_/status/2134535703241638097"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-54-ssgreaper_-e49b1046a90c.webp" alt="Rainforest Verbatim-JSON Structured Prompt Visual Proof" width="100%" /></a>
 
 ## Technical Notes
 

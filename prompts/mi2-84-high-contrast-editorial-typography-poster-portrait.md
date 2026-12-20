@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-84` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photo Edit` · **Aspect Ratio**: `9:16` · **Date**: `2026-12-20` · **Author**: [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134522403627970562)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-84-high-contrast-editorial-typography-poster-portrait) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-84-high-contrast-editorial-typography-poster-portrait) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/SSGREAPER_/status/2134522403627970562)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-84) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-84) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-84) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-84) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/SSGREAPER_/status/2134522403627970562)
 
-<a href="https://x.com/SSGREAPER_/status/2134522403627970562"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-84-ssgreaper_-bb98a4a0eaca.webp" alt="High-Contrast Editorial Typography Poster Portrait" width="100%" /></a>
+<a href="https://x.com/SSGREAPER_/status/2134522403627970562"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-84-ssgreaper_-bb98a4a0eaca.webp" alt="High-Contrast Editorial Typography Poster Portrait" width="100%" /></a>
 
 ## Technical Notes
 

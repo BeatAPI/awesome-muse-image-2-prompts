@@ -1,264 +1,273 @@
-<p align="center"><a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-hero"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/hero-cinema-2aa9099a47b3.webp" alt="Awesome Muse Image 2 Prompts" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Image 2 Prompts by BeatAPI" width="100%" /></a></p>
 
 # Awesome Muse Image 2 Prompts（中文版）
 
-> **[Muse Image 2 API（$0.008/张）](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-nav-image-api) · [Muse Image 2 文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-nav-image-docs) · [快速上手文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-nav-quick-guide) · [价格表（省 20%）](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-nav-pricing) · [获取 API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-nav-dashboard) · [姊妹仓：Muse Video 2 (214 条)](https://github.com/BeatAPI/awesome-muse-video-2-prompts)**
+由 [BeatAPI](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-lead-brand) 维护的 **Meta Muse Image 2** 开源提示词画廊（**213 条核验 X 案例 · 永久 R2 WebP 预览**）— **`$0.008/张`** 全画幅一口价（比官方省 **20%**）、**10 图编辑 0 加价**、失败任务 100% 退款。
 
-[English](./README.md)
+[**Use API（$0.008/张）**](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-nav-image-api) · [**价格表（省 20%）**](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-nav-pricing) · [**API 文档**](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-nav-image-docs) · [**获取 Key**](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-nav-dashboard) · [**RapidAPI**](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) · [全部 213 条索引](#all-prompts) · [姊妹仓：Muse Video 2 (214)](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [English](./README.md)
 
-**实战视频讲解与 10 图编辑实测（YouTube）：** [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ)
+**YouTube 实测与算账：** [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ)
 
-面向 **Meta Muse Image 2**（`muse-image-2`）的专属开源提示词与实战案例画廊，全量收录 **213 条经核验的 X 精选公开图像帖子与改编提示词**（全量永久 R2 WebP 托管），全部保留原作者署名并可直接通过 **BeatAPI** 一键复现（**`$0.008/张`** 全画幅同价、**10 图编辑 0 加价**、**失败任务 100% 退款**）。如需 720p 原生音频视频案例，请访问姊妹仓：**[`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts)**（214 条纯 Muse Video 2 案例）。
+**按场景浏览：** [写实摄影与人像质感 (6)](#photorealism-portraits) · [商业美食与片场实拍 (6)](#commercial-product) · [多图参考与精准编辑 (6)](#multi-reference-editing) · [文字排版与海报设计 (6)](#typography-posters) · [概念艺术与风格化插画 (9)](#concept-art-illustration)
 
-## 公开独立图像盲测成绩（2026 年 12 月发布窗口实测）
+<a id="photorealism-portraits"></a>
 
-- **Arena.ai Image Arena（`muse-image-2`）**：**多图编辑 #4**（Elo `1,480 ± 6`）、**单图编辑 #7**（Elo `1,459 ± 7`）、**文生图 #7**（Elo `1,368 ± 8`）。
-- **低成本关键帧先行闭环**：用 **`$0.008/张`** 先锁死角色、商品、文字海报与镜头构图，再将成图喂入 `muse-video-2`（`$0.01/秒`）生成带声大片，大幅降低视频试错成本。
-
-## 为什么通过 BeatAPI 调用 Muse Image 2
-
-| 核心能力 | Meta Muse Image 2 (`muse-image-2`) @ BeatAPI |
-| --- | --- |
-| **BeatAPI 接口** | `POST https://api.beatapi.io/v1/images/tasks` |
-| **BeatAPI 公开价格** | **`$0.008 / 张`**（全部 6 种画幅统一一口价） |
-| **对比 Meta 官方 API** | **直省 20%**（Meta 官方 `$0.01/张`） |
-| **多图参考编辑** | `images`：`1`–`10` 条公开 HTTPS 图链（≤40 MB，**0 加价**；注意字段名为 `images`） |
-| **支持画幅** | `auto`（默认）、`1:1`、`16:9`、`9:16`、`4:3`、`3:4` |
-| **输出规格** | 每次异步任务输出 1 张高像素原生尺寸图片（`GET /v1/tasks/{task_id}` 轮询） |
-| **失败退款保障** | **100% 失败退款**：单任务失败退回该任务预留金额；链式流程中已成功步骤单独计费，最终结算以 `data.usage` 为准 |
-
-## Muse Image 2 -> Muse Video 2 黄金闭环（10 秒成片仅 `$0.108`）
-
-1. 先用 **`muse-image-2`**（**`$0.008/张`**，支持最多 10 张 `images` 0 加价参考编辑）精准锁死角色、商品与美术关键帧。
-2. 将返回的 HTTPS `output.url` 直接传入 **`muse-video-2`** 的 `reference_images` 字段生成 4–30 秒 720p 原生同步音频大片（详见姊妹仓 [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts)）。
-3. 本地参考图可先经 `POST https://api.beatapi.io/v1/files` 上传获取公网 URL，配合 `Idempotency-Key`（24h 防重扣）与 `GET https://api.beatapi.io/v1/tasks/{task_id}` 轮询或 `callback_url` Webhook 完成生产级接入。
-
-## BeatAPI Muse 2 开源开发生态（6 仓联动）
-
-| 仓库 | 定位 |
-| --- | --- |
-| [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) | 本仓 — 213 条纯 Muse Image 2 精选 X 案例、永久 R2 高清视觉墙与即拷即用 cURL 详情页 |
-| [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) | 姊妹仓 — 214 条纯 Muse Video 2 精选 X 案例（`$0.01/秒`，比官方省 87.5%） |
-| [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) | 生产级 API 起步包（Python / Node.js / TypeScript / cURL） |
-| [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) | 面向 AI 编程与创意 Agent 的 MCP Server |
-| [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) | n8n 自动化生图/视频节点与工作流模板 |
-| [`BeatAPI/comfyui-muse-video-2`](https://github.com/BeatAPI/comfyui-muse-video-2) | ComfyUI 自定义节点（支持 Muse Image 2 -> Muse Video 2 多图参考链路） |
-
-## 目录
-
-- [Muse Image 2 精选画廊 (213 条案例 · 30 张精选大图)](#muse-image-2-showcase)
-- [BeatAPI 官方资源与 6 仓开发生态](#beatapi-official-resources)
-
-本目录共收录 **213** 条经核验的纯 Muse Image 2 公开 X 图像案例（全部 **213/213** 均已托管永久 R2 WebP 缩略图，上方展示 **30** 张满行 3 列精选视觉墙，头排 6 张与顶部封面同款；[下载完整结构化目录 data/cases.json](./data/cases.json)）。
-
-<a name="muse-image-2-showcase"></a>
-
-## Muse Image 2 精选案例（213 条 · $0.008/张 · 10 图编辑 0 加价）
-
-精选 **30** 张高清实测案例图（3 列 × 10 行等宽满行视觉墙），点击任意卡片查看完整提示词与一键复现 cURL；下方折叠表包含全部 **213** 条图像案例。
+## 写实摄影与人像质感 (6) · [调用写实生图 API（$0.008/张） →](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-sec-photorealism-portraits)
 
 <table>
 <tr>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-124-crimson-gold-cyber-geisha-haute-couture-concept.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-124-calor1038-255002dc8d69.webp" alt="绯红暗金赛博艺伎高定艺术概念写实人像" width="100%" /></a><br>
 <a href="./prompts/mi2-124-crimson-gold-cyber-geisha-haute-couture-concept.md"><strong>绯红暗金赛博艺伎高定艺术概念写实人像</strong></a><br>
-<a href="https://x.com/calor1038/status/2134286582752387351">@calor1038</a> · <a href="./prompts/mi2-124-crimson-gold-cyber-geisha-haute-couture-concept.md">详情</a><br>
-<sub>3:4 · Photorealism</sub>
+<a href="https://x.com/calor1038/status/2134286582752387351">@calor1038</a><br>
+<sub><a href="./prompts/mi2-124-crimson-gold-cyber-geisha-haute-couture-concept.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-124">调用 API →</a> · 3:4 · Photorealism</sub>
 </td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-36-dylanbishopx-c267fcc93ebc.webp" alt="高清晰度写实渲染初体验" width="100%" /></a><br>
+<a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md"><strong>高清晰度写实渲染初体验</strong></a><br>
+<a href="https://x.com/DylanBishopX/status/2133372877068226650">@DylanBishopX</a><br>
+<sub><a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-36">调用 API →</a> · 3:4 · Photorealism</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-75-ssgreaper_-0e7a7559c42b.webp" alt="连贯图腾纹身电竞玩家肖像（6 抽精选最佳）" width="100%" /></a><br>
+<a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md"><strong>连贯图腾纹身电竞玩家肖像（6 抽精选最佳）</strong></a><br>
+<a href="https://x.com/SSGREAPER_/status/2134520526865670344">@SSGREAPER_</a><br>
+<sub><a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-75">调用 API →</a> · 3:4 · Photorealism</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-160-swiat_ai-39142b9d289e.webp" alt="法式暖灯小酒馆电影感写实人像摄影（9:16）" width="100%" /></a><br>
+<a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md"><strong>法式暖灯小酒馆电影感写实人像摄影（9:16）</strong></a><br>
+<a href="https://x.com/swiat_ai/status/2133609513550828025">@swiat_ai</a><br>
+<sub><a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-160">调用 API →</a> · 9:16 · Stylized Art</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-07-taa0802-69414e1c70fb.webp" alt="雪夜商店街深红大衣双参考图融合实测" width="100%" /></a><br>
+<a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md"><strong>雪夜商店街深红大衣双参考图融合实测</strong></a><br>
+<a href="https://x.com/taa0802/status/2133503721560748498">@taa0802</a><br>
+<sub><a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-07">调用 API →</a> · 9:16 · Infographic &amp; Text</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-76-autumn-extreme-close-up-keyframe-for-video.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-76-ssgreaper_-b100d7e8bf0e.webp" alt="秋日特写关键帧：专为 Muse Video 2 动效打底" width="100%" /></a><br>
+<a href="./prompts/mi2-76-autumn-extreme-close-up-keyframe-for-video.md"><strong>秋日特写关键帧：专为 Muse Video 2 动效打底</strong></a><br>
+<a href="https://x.com/SSGREAPER_/status/2134523745125695518">@SSGREAPER_</a><br>
+<sub><a href="./prompts/mi2-76-autumn-extreme-close-up-keyframe-for-video.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-76">调用 API →</a> · 9:16 · Image -&gt; Video Workflow</sub>
+</td>
+</tr>
+</table>
+
+<a id="commercial-product"></a>
+
+## 商业美食与片场实拍 (6) · [调用商业生图 API（$0.008/张） →](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-sec-commercial-product)
+
+<table>
+<tr>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-183-charcoal-grilled-wagyu-steak-hyper-real-food.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-183-chrono_tool-70429fdb8e5e.webp" alt="日式炭烤和牛定食极致写实商业美食摄影实测" width="100%" /></a><br>
 <a href="./prompts/mi2-183-charcoal-grilled-wagyu-steak-hyper-real-food.md"><strong>日式炭烤和牛定食极致写实商业美食摄影实测</strong></a><br>
-<a href="https://x.com/chrono_tool/status/2133512228272046554">@chrono_tool</a> · <a href="./prompts/mi2-183-charcoal-grilled-wagyu-steak-hyper-real-food.md">详情</a><br>
-<sub>4:3 · Photorealism</sub>
+<a href="https://x.com/chrono_tool/status/2133512228272046554">@chrono_tool</a><br>
+<sub><a href="./prompts/mi2-183-charcoal-grilled-wagyu-steak-hyper-real-food.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-183">调用 API →</a> · 4:3 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-81-ssgreaper_-755c558833c5.webp" alt="半真人半手工折纸雕塑创意人像编辑实测" width="100%" /></a><br>
-<a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md"><strong>半真人半手工折纸雕塑创意人像编辑实测</strong></a><br>
-<a href="https://x.com/SSGREAPER_/status/2134532026246328417">@SSGREAPER_</a> · <a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md">详情</a><br>
-<sub>3:4 · Photo Edit</sub>
+<a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-09-jinosabu1999-d0221705edc3.webp" alt="文生图排版细节与画面锐度实测" width="100%" /></a><br>
+<a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md"><strong>文生图排版细节与画面锐度实测</strong></a><br>
+<a href="https://x.com/JinoSabu1999/status/2133384197771571521">@JinoSabu1999</a><br>
+<sub><a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-09">调用 API →</a> · 4:3 · Infographic &amp; Text</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-91-sub-cent-image-trial-economics-720p-delivery.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-91-chenyijl-64c5a4277ff5.webp" alt="1 美分低成本试错经济学与 720p 交付画质客观评价" width="100%" /></a><br>
+<a href="./prompts/mi2-91-sub-cent-image-trial-economics-720p-delivery.md"><strong>1 美分低成本试错经济学与 720p 交付画质客观评价</strong></a><br>
+<a href="https://x.com/chenYijl/status/2133825229302735319">@chenYijl</a><br>
+<sub><a href="./prompts/mi2-91-sub-cent-image-trial-economics-720p-delivery.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-91">调用 API →</a> · 4:3 · Image -&gt; Video Workflow</sub>
 </td>
 </tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-28-burakbuilds-578c6611558f.webp" alt="写实人物同框构图实测" width="100%" /></a><br>
+<a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md"><strong>写实人物同框构图实测</strong></a><br>
+<a href="https://x.com/burakbuilds/status/2133392150469689717">@burakbuilds</a><br>
+<sub><a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-28">调用 API →</a> · 16:9 · Photorealism</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-120-30-second-creative-studio-desktop-editorial-visual.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-120-tuyoupro-2a53b9821da4.webp" alt="创作者桌面工作台：30 秒音画视频时代视觉图" width="100%" /></a><br>
+<a href="./prompts/mi2-120-30-second-creative-studio-desktop-editorial-visual.md"><strong>创作者桌面工作台：30 秒音画视频时代视觉图</strong></a><br>
+<a href="https://x.com/tuyoupro/status/2133372836098273554">@tuyoupro</a><br>
+<sub><a href="./prompts/mi2-120-30-second-creative-studio-desktop-editorial-visual.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-120">调用 API →</a> · 16:9 · Photo Edit</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-46-continuity-first-production-pipeline-image-keyframes-to.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-46-vipxpf-0341bd80d85a.webp" alt="跨镜头角色与光影连贯性工业工作流图解" width="100%" /></a><br>
+<a href="./prompts/mi2-46-continuity-first-production-pipeline-image-keyframes-to.md"><strong>跨镜头角色与光影连贯性工业工作流图解</strong></a><br>
+<a href="https://x.com/vipxpf/status/2134250409451815149">@vipxpf</a><br>
+<sub><a href="./prompts/mi2-46-continuity-first-production-pipeline-image-keyframes-to.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-46">调用 API →</a> · 16:9 · Image -&gt; Video Workflow</sub>
+</td>
+</tr>
+</table>
+
+<a id="multi-reference-editing"></a>
+
+## 多图参考与精准编辑 (6) · [调用 10 图参考编辑 API（0 加价） →](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-sec-multi-reference-editing)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-81-ssgreaper_-755c558833c5.webp" alt="半真人半手工折纸雕塑创意人像编辑实测" width="100%" /></a><br>
+<a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md"><strong>半真人半手工折纸雕塑创意人像编辑实测</strong></a><br>
+<a href="https://x.com/SSGREAPER_/status/2134532026246328417">@SSGREAPER_</a><br>
+<sub><a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-81">调用 API →</a> · 3:4 · Photo Edit</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-14-season-only-edit-while-locking-street.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-14-xxmanprompts-554154e5dc9f.webp" alt="仅切换季节而 100% 锁定招牌文字精准编辑" width="100%" /></a><br>
+<a href="./prompts/mi2-14-season-only-edit-while-locking-street.md"><strong>仅切换季节而 100% 锁定招牌文字精准编辑</strong></a><br>
+<a href="https://x.com/XXmanPrompts/status/2133444874309648871">@XXmanPrompts</a><br>
+<sub><a href="./prompts/mi2-14-season-only-edit-while-locking-street.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-14">调用 API →</a> · 3:4 · Infographic &amp; Text</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-06-hinakelos-4b6e6bf354af.webp" alt="柔和自然光写实人物肖像生成实测" width="100%" /></a><br>
+<a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md"><strong>柔和自然光写实人物肖像生成实测</strong></a><br>
+<a href="https://x.com/hinakelos/status/2133543703654625528">@hinakelos</a><br>
+<sub><a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-06">调用 API →</a> · 3:4 · Photorealism</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-19-generational-leap-same-prompt-layout-quality.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-19-eiji_who-29274de83e0c.webp" alt="代际跃升：同提示词自动排版与画质对比" width="100%" /></a><br>
+<a href="./prompts/mi2-19-generational-leap-same-prompt-layout-quality.md"><strong>代际跃升：同提示词自动排版与画质对比</strong></a><br>
+<a href="https://x.com/eiji_who/status/2133535242778780126">@eiji_who</a><br>
+<sub><a href="./prompts/mi2-19-generational-leap-same-prompt-layout-quality.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-19">调用 API →</a> · 16:9 · Image -&gt; Video Workflow</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-20-nxrskyz-303c02aa8813.webp" alt="写实人像布光与皮肤纹理实测" width="100%" /></a><br>
+<a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md"><strong>写实人像布光与皮肤纹理实测</strong></a><br>
+<a href="https://x.com/nxrskyz/status/2133409275326410867">@nxrskyz</a><br>
+<sub><a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-20">调用 API →</a> · 16:9 · Photorealism</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-10-braintivity_x-1d864a1ce53d.webp" alt="解决 YouTube 创作者跨镜头角色一致性痛点" width="100%" /></a><br>
+<a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md"><strong>解决 YouTube 创作者跨镜头角色一致性痛点</strong></a><br>
+<a href="https://x.com/Braintivity_X/status/2133549166672458051">@Braintivity_X</a><br>
+<sub><a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-10">调用 API →</a> · 16:9 · Photo Edit</sub>
+</td>
+</tr>
+</table>
+
+<a id="typography-posters"></a>
+
+## 文字排版与海报设计 (6) · [调用文字海报 API（$0.008/张） →](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-sec-typography-posters)
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-84-ssgreaper_-bb98a4a0eaca.webp" alt="高反差杂志风大字海报人像编辑实测" width="100%" /></a><br>
+<a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md"><strong>高反差杂志风大字海报人像编辑实测</strong></a><br>
+<a href="https://x.com/SSGREAPER_/status/2134522403627970562">@SSGREAPER_</a><br>
+<sub><a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-84">调用 API →</a> · 9:16 · Photo Edit</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-103-vibrant-anime-stylized-collector-storefront-poster-9.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-103-cardmapjp-d327cc310ac7.webp" alt="高饱和二次元狐耳看板娘店铺海报（9:16 实测）" width="100%" /></a><br>
+<a href="./prompts/mi2-103-vibrant-anime-stylized-collector-storefront-poster-9.md"><strong>高饱和二次元狐耳看板娘店铺海报（9:16 实测）</strong></a><br>
+<a href="https://x.com/cardmapjp/status/2133378596454670749">@cardmapjp</a><br>
+<sub><a href="./prompts/mi2-103-vibrant-anime-stylized-collector-storefront-poster-9.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-103">调用 API →</a> · 9:16 · Image -&gt; Video Workflow</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-145-crisp-anime-morning-broadcast-character-illustration-9.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-145-ai_eris_log-d6573292ae3e.webp" alt="早安播报风清新二次元角色插画（9:16 竖屏）" width="100%" /></a><br>
+<a href="./prompts/mi2-145-crisp-anime-morning-broadcast-character-illustration-9.md"><strong>早安播报风清新二次元角色插画（9:16 竖屏）</strong></a><br>
+<a href="https://x.com/AI_Eris_Log/status/2133733651057881488">@AI_Eris_Log</a><br>
+<sub><a href="./prompts/mi2-145-crisp-anime-morning-broadcast-character-illustration-9.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-145">调用 API →</a> · 9:16 · Infographic &amp; Text</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-11-timliu92-f554072a36c0.webp" alt="中文海报排版、写实手部、计数与信息图 4 组实测" width="100%" /></a><br>
+<a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md"><strong>中文海报排版、写实手部、计数与信息图 4 组实测</strong></a><br>
+<a href="https://x.com/timliu92/status/2133424287424164341">@timliu92</a><br>
+<sub><a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-11">调用 API →</a> · 4:3 · Photorealism</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-127-midday-planetarium-4-panel-japanese-manga-page.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-127-riddi0908-69f00ada227e.webp" alt="《正午宇宙漫步》天文馆四格日语漫画完整排版实测" width="100%" /></a><br>
+<a href="./prompts/mi2-127-midday-planetarium-4-panel-japanese-manga-page.md"><strong>《正午宇宙漫步》天文馆四格日语漫画完整排版实测</strong></a><br>
+<a href="https://x.com/riddi0908/status/2134129098024722941">@riddi0908</a><br>
+<sub><a href="./prompts/mi2-127-midday-planetarium-4-panel-japanese-manga-page.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-127">调用 API →</a> · 4:3 · Photorealism</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-18-jaidcel-46e643b47c7f.webp" alt="杂志级视觉风格与光影一致性研究" width="100%" /></a><br>
+<a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md"><strong>杂志级视觉风格与光影一致性研究</strong></a><br>
+<a href="https://x.com/Jaidcel/status/2133441843685917022">@Jaidcel</a><br>
+<sub><a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-18">调用 API →</a> · 4:3 · Photo Edit</sub>
+</td>
+</tr>
+</table>
+
+<a id="concept-art-illustration"></a>
+
+## 概念艺术与风格化插画 (9) · [调用概念艺术 API（$0.008/张） →](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=section&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-sec-concept-art-illustration)
+
+<table>
 <tr>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-96-floating-whale-island-architectural-fantasy-zero-direction.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-96-mukuarchives-739dd34f38de.webp" alt="零限制创意极境：鲸鱼背上的浮空奇幻岛屿建筑光影" width="100%" /></a><br>
 <a href="./prompts/mi2-96-floating-whale-island-architectural-fantasy-zero-direction.md"><strong>零限制创意极境：鲸鱼背上的浮空奇幻岛屿建筑光影</strong></a><br>
-<a href="https://x.com/mukuarchives/status/2134512383045599440">@mukuarchives</a> · <a href="./prompts/mi2-96-floating-whale-island-architectural-fantasy-zero-direction.md">详情</a><br>
-<sub>9:16 · Photorealism</sub>
+<a href="https://x.com/mukuarchives/status/2134512383045599440">@mukuarchives</a><br>
+<sub><a href="./prompts/mi2-96-floating-whale-island-architectural-fantasy-zero-direction.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-96">调用 API →</a> · 9:16 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-84-ssgreaper_-bb98a4a0eaca.webp" alt="高反差杂志风大字海报人像编辑实测" width="100%" /></a><br>
-<a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md"><strong>高反差杂志风大字海报人像编辑实测</strong></a><br>
-<a href="https://x.com/SSGREAPER_/status/2134522403627970562">@SSGREAPER_</a> · <a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md">详情</a><br>
-<sub>9:16 · Photo Edit</sub>
+<a href="./prompts/mi2-55-levitating-sorceress-over-cloud-sea-with-circling.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-55-ssgreaper_-28a05bed03ac.webp" alt="云海凌空女术士与群鹤环绕奇幻插画" width="100%" /></a><br>
+<a href="./prompts/mi2-55-levitating-sorceress-over-cloud-sea-with-circling.md"><strong>云海凌空女术士与群鹤环绕奇幻插画</strong></a><br>
+<a href="https://x.com/SSGREAPER_/status/2134521053510807824">@SSGREAPER_</a><br>
+<sub><a href="./prompts/mi2-55-levitating-sorceress-over-cloud-sea-with-circling.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-55">调用 API →</a> · 9:16 · Stylized Art</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-160-swiat_ai-39142b9d289e.webp" alt="法式暖灯小酒馆电影感写实人像摄影（9:16）" width="100%" /></a><br>
-<a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md"><strong>法式暖灯小酒馆电影感写实人像摄影（9:16）</strong></a><br>
-<a href="https://x.com/swiat_ai/status/2133609513550828025">@swiat_ai</a> · <a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md">详情</a><br>
-<sub>9:16 · Stylized Art</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-03-official-launch-showcase-muse-image-2.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-03-hjshah9-cd22de06ed6c.webp" alt="官方上线样片：Muse Image 2 与 Video 2" width="100%" /></a><br>
-<a href="./prompts/mi2-03-official-launch-showcase-muse-image-2.md"><strong>官方上线样片：Muse Image 2 与 Video 2</strong></a><br>
-<a href="https://x.com/hjshah9/status/2133344301606441077">@hjshah9</a> · <a href="./prompts/mi2-03-official-launch-showcase-muse-image-2.md">详情</a><br>
-<sub>16:9 · Official Launch</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-05-precision-face-swap-preserving-natural-hairline.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-05-tomlikesrobots-d741ce2ed73f.webp" alt="保留自然发际线与脸型结构的精准换脸实测" width="100%" /></a><br>
-<a href="./prompts/mi2-05-precision-face-swap-preserving-natural-hairline.md"><strong>保留自然发际线与脸型结构的精准换脸实测</strong></a><br>
-<a href="https://x.com/TomLikesRobots/status/2133516805977055387">@TomLikesRobots</a> · <a href="./prompts/mi2-05-precision-face-swap-preserving-natural-hairline.md">详情</a><br>
-<sub>16:9 · Photo Edit</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-06-hinakelos-4b6e6bf354af.webp" alt="柔和自然光写实人物肖像生成实测" width="100%" /></a><br>
-<a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md"><strong>柔和自然光写实人物肖像生成实测</strong></a><br>
-<a href="https://x.com/hinakelos/status/2133543703654625528">@hinakelos</a> · <a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md">详情</a><br>
-<sub>16:9 · Photorealism</sub>
+<a href="./prompts/mi2-64-adventure-game-4-character-keyframe-sheet-for.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-64-emmyb0y-37ea5f89ead3.webp" alt="冒险游戏四人组关键帧生成与 10 秒动画衔接" width="100%" /></a><br>
+<a href="./prompts/mi2-64-adventure-game-4-character-keyframe-sheet-for.md"><strong>冒险游戏四人组关键帧生成与 10 秒动画衔接</strong></a><br>
+<a href="https://x.com/emmyb0y/status/2134078567789347102">@emmyb0y</a><br>
+<sub><a href="./prompts/mi2-64-adventure-game-4-character-keyframe-sheet-for.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-64">调用 API →</a> · 9:16 · Image -&gt; Video Workflow</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-07-taa0802-69414e1c70fb.webp" alt="雪夜商店街深红大衣双参考图融合实测" width="100%" /></a><br>
-<a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md"><strong>雪夜商店街深红大衣双参考图融合实测</strong></a><br>
-<a href="https://x.com/taa0802/status/2133503721560748498">@taa0802</a> · <a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md">详情</a><br>
-<sub>16:9 · Infographic &amp; Text</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-09-jinosabu1999-d0221705edc3.webp" alt="文生图排版细节与画面锐度实测" width="100%" /></a><br>
-<a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md"><strong>文生图排版细节与画面锐度实测</strong></a><br>
-<a href="https://x.com/JinoSabu1999/status/2133384197771571521">@JinoSabu1999</a> · <a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md">详情</a><br>
-<sub>16:9 · Infographic &amp; Text</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-10-braintivity_x-1d864a1ce53d.webp" alt="解决 YouTube 创作者跨镜头角色一致性痛点" width="100%" /></a><br>
-<a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md"><strong>解决 YouTube 创作者跨镜头角色一致性痛点</strong></a><br>
-<a href="https://x.com/Braintivity_X/status/2133549166672458051">@Braintivity_X</a> · <a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md">详情</a><br>
-<sub>16:9 · Photo Edit</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-11-timliu92-f554072a36c0.webp" alt="中文海报排版、写实手部、计数与信息图 4 组实测" width="100%" /></a><br>
-<a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md"><strong>中文海报排版、写实手部、计数与信息图 4 组实测</strong></a><br>
-<a href="https://x.com/timliu92/status/2133424287424164341">@timliu92</a> · <a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md">详情</a><br>
-<sub>16:9 · Photorealism</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-14-season-only-edit-while-locking-street.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-14-xxmanprompts-554154e5dc9f.webp" alt="仅切换季节而 100% 锁定招牌文字精准编辑" width="100%" /></a><br>
-<a href="./prompts/mi2-14-season-only-edit-while-locking-street.md"><strong>仅切换季节而 100% 锁定招牌文字精准编辑</strong></a><br>
-<a href="https://x.com/XXmanPrompts/status/2133444874309648871">@XXmanPrompts</a> · <a href="./prompts/mi2-14-season-only-edit-while-locking-street.md">详情</a><br>
-<sub>16:9 · Infographic &amp; Text</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-17-hyper-realistic-handwritten-note-typography-test.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-17-rishabhxai-6466d24632db.webp" alt="以假乱真的手写字体质感渲染实测" width="100%" /></a><br>
-<a href="./prompts/mi2-17-hyper-realistic-handwritten-note-typography-test.md"><strong>以假乱真的手写字体质感渲染实测</strong></a><br>
-<a href="https://x.com/rishabhxAi/status/2133334751096528979">@rishabhxAi</a> · <a href="./prompts/mi2-17-hyper-realistic-handwritten-note-typography-test.md">详情</a><br>
-<sub>16:9 · Infographic &amp; Text</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-18-jaidcel-46e643b47c7f.webp" alt="杂志级视觉风格与光影一致性研究" width="100%" /></a><br>
-<a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md"><strong>杂志级视觉风格与光影一致性研究</strong></a><br>
-<a href="https://x.com/Jaidcel/status/2133441843685917022">@Jaidcel</a> · <a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md">详情</a><br>
-<sub>16:9 · Photo Edit</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-20-nxrskyz-303c02aa8813.webp" alt="写实人像布光与皮肤纹理实测" width="100%" /></a><br>
-<a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md"><strong>写实人像布光与皮肤纹理实测</strong></a><br>
-<a href="https://x.com/nxrskyz/status/2133409275326410867">@nxrskyz</a> · <a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md">详情</a><br>
-<sub>16:9 · Photorealism</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-24-stylized-character-consistency-benchmark-pass.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-24-c4chaos-89a48f17548a.webp" alt="高难度角色一致性基准测试通关" width="100%" /></a><br>
-<a href="./prompts/mi2-24-stylized-character-consistency-benchmark-pass.md"><strong>高难度角色一致性基准测试通关</strong></a><br>
-<a href="https://x.com/c4chaos/status/2133459952626975141">@c4chaos</a> · <a href="./prompts/mi2-24-stylized-character-consistency-benchmark-pass.md">详情</a><br>
-<sub>16:9 · Character Consistency</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-28-burakbuilds-578c6611558f.webp" alt="写实人物同框构图实测" width="100%" /></a><br>
-<a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md"><strong>写实人物同框构图实测</strong></a><br>
-<a href="https://x.com/burakbuilds/status/2133392150469689717">@burakbuilds</a> · <a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md">详情</a><br>
-<sub>16:9 · Photorealism</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-29-ai_akari_ai-6c59ca1dd3c6.webp" alt="风格化插画完成度与色彩层次实测" width="100%" /></a><br>
-<a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md"><strong>风格化插画完成度与色彩层次实测</strong></a><br>
-<a href="https://x.com/AI_Akari_AI/status/2133488127935426813">@AI_Akari_AI</a> · <a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md">详情</a><br>
-<sub>16:9 · Stylized Art</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-36-dylanbishopx-c267fcc93ebc.webp" alt="高清晰度写实渲染初体验" width="100%" /></a><br>
-<a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md"><strong>高清晰度写实渲染初体验</strong></a><br>
-<a href="https://x.com/DylanBishopX/status/2133372877068226650">@DylanBishopX</a> · <a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md">详情</a><br>
-<sub>16:9 · Photorealism</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-39-uniyume-e09a8dc619f2.webp" alt="《光之图鉴》75 组窗边木漏日与四季光影精选" width="100%" /></a><br>
-<a href="./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md"><strong>《光之图鉴》75 组窗边木漏日与四季光影精选</strong></a><br>
-<a href="https://x.com/uniyume/status/2133767198573244791">@uniyume</a> · <a href="./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md">详情</a><br>
-<sub>3:4 · Stylized Art</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-41-chrisonss-adc31385da32.webp" alt="结构化 JSON 提示词：9:16 手机随拍超写实生活人像" width="100%" /></a><br>
-<a href="./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md"><strong>结构化 JSON 提示词：9:16 手机随拍超写实生活人像</strong></a><br>
-<a href="https://x.com/chrisonss/status/2134261702250156428">@chrisonss</a> · <a href="./prompts/mi2-41-structured-json-prompt-candid-9-16-smartphone.md">详情</a><br>
-<sub>9:16 · Benchmark Leaderboard</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-51-low-resolution-candid-nighttime-selfie-texture-study.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-51-cratepw-89e78f45d420.webp" alt="低像素手持夜景自拍颗粒感与肤质写实测试" width="100%" /></a><br>
-<a href="./prompts/mi2-51-low-resolution-candid-nighttime-selfie-texture-study.md"><strong>低像素手持夜景自拍颗粒感与肤质写实测试</strong></a><br>
-<a href="https://x.com/CratePW/status/2134421501801558022">@CratePW</a> · <a href="./prompts/mi2-51-low-resolution-candid-nighttime-selfie-texture-study.md">详情</a><br>
-<sub>9:16 · Photorealism</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-53-zero-edit-straight-out-of-model-single.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-53-ssgreaper_-f2e43d65ae39.webp" alt="零后期单提示词原图直出质感实测" width="100%" /></a><br>
-<a href="./prompts/mi2-53-zero-edit-straight-out-of-model-single.md"><strong>零后期单提示词原图直出质感实测</strong></a><br>
-<a href="https://x.com/SSGREAPER_/status/2134412358013579629">@SSGREAPER_</a> · <a href="./prompts/mi2-53-zero-edit-straight-out-of-model-single.md">详情</a><br>
-<sub>9:16 · Photo Edit</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-57-poolside-verbatim-json-photorealism-proof.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-57-ssgreaper_-0cbdb1ccaf40.webp" alt="泳池日光严格 JSON 提示词写实渲染验证" width="100%" /></a><br>
-<a href="./prompts/mi2-57-poolside-verbatim-json-photorealism-proof.md"><strong>泳池日光严格 JSON 提示词写实渲染验证</strong></a><br>
-<a href="https://x.com/SSGREAPER_/status/2134532919591137493">@SSGREAPER_</a> · <a href="./prompts/mi2-57-poolside-verbatim-json-photorealism-proof.md">详情</a><br>
-<sub>9:16 · Infographic &amp; Text</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-62-persian-creator-photorealism-lighting-fidelity-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-62-itsavanik-08439fbcdca0.webp" alt="波斯语创作者写实人像与光影保真度样片" width="100%" /></a><br>
-<a href="./prompts/mi2-62-persian-creator-photorealism-lighting-fidelity-showcase.md"><strong>波斯语创作者写实人像与光影保真度样片</strong></a><br>
-<a href="https://x.com/itsavanik/status/2133834677639057615">@itsavanik</a> · <a href="./prompts/mi2-62-persian-creator-photorealism-lighting-fidelity-showcase.md">详情</a><br>
-<sub>1:1 · Photorealism</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-75-ssgreaper_-0e7a7559c42b.webp" alt="连贯图腾纹身电竞玩家肖像（6 抽精选最佳）" width="100%" /></a><br>
-<a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md"><strong>连贯图腾纹身电竞玩家肖像（6 抽精选最佳）</strong></a><br>
-<a href="https://x.com/SSGREAPER_/status/2134520526865670344">@SSGREAPER_</a> · <a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md">详情</a><br>
-<sub>3:4 · Photorealism</sub>
-</td>
-<td width="33%" valign="top">
-<a href="./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-80-ssgreaper_-6472479db262.webp" alt="宽松毛衣与三只小猫温馨治愈动漫静帧" width="100%" /></a><br>
+<a href="./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-80-ssgreaper_-6472479db262.webp" alt="宽松毛衣与三只小猫温馨治愈动漫静帧" width="100%" /></a><br>
 <a href="./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md"><strong>宽松毛衣与三只小猫温馨治愈动漫静帧</strong></a><br>
-<a href="https://x.com/SSGREAPER_/status/2134522849176224209">@SSGREAPER_</a> · <a href="./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md">详情</a><br>
-<sub>3:4 · Stylized Art</sub>
+<a href="https://x.com/SSGREAPER_/status/2134522849176224209">@SSGREAPER_</a><br>
+<sub><a href="./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-80">调用 API →</a> · 3:4 · Stylized Art</sub>
 </td>
 <td width="33%" valign="top">
-<a href="./prompts/mi2-157-thunderstorm-red-and-white-coastal-lighthouse-art.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-157-heathergreen-0a1394d0a868.webp" alt="雷暴惊涛骇浪与红白灯塔戏剧化风景写实画" width="100%" /></a><br>
-<a href="./prompts/mi2-157-thunderstorm-red-and-white-coastal-lighthouse-art.md"><strong>雷暴惊涛骇浪与红白灯塔戏剧化风景写实画</strong></a><br>
-<a href="https://x.com/heathergreen/status/2133682465256448038">@heathergreen</a> · <a href="./prompts/mi2-157-thunderstorm-red-and-white-coastal-lighthouse-art.md">详情</a><br>
-<sub>16:9 · Photorealism</sub>
+<a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-29-ai_akari_ai-6c59ca1dd3c6.webp" alt="风格化插画完成度与色彩层次实测" width="100%" /></a><br>
+<a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md"><strong>风格化插画完成度与色彩层次实测</strong></a><br>
+<a href="https://x.com/AI_Akari_AI/status/2133488127935426813">@AI_Akari_AI</a><br>
+<sub><a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-29">调用 API →</a> · 3:4 · Stylized Art</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-83-collectible-resin-statue-mockup-with-engraved-front.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-83-ssgreaper_-c9f65fbecbea.webp" alt="雕像收藏手办渲染与底座铭牌清晰文字实测" width="100%" /></a><br>
+<a href="./prompts/mi2-83-collectible-resin-statue-mockup-with-engraved-front.md"><strong>雕像收藏手办渲染与底座铭牌清晰文字实测</strong></a><br>
+<a href="https://x.com/SSGREAPER_/status/2134523299044749400">@SSGREAPER_</a><br>
+<sub><a href="./prompts/mi2-83-collectible-resin-statue-mockup-with-engraved-front.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-83">调用 API →</a> · 3:4 · Stylized Art</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-143-festive-holiday-yeti-toy-workshop-3d-character.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-143-heathergreen-b9723ca7ae96.webp" alt="圣诞雪怪与玩具工坊高精 3D 角色渲染实测" width="100%" /></a><br>
+<a href="./prompts/mi2-143-festive-holiday-yeti-toy-workshop-3d-character.md"><strong>圣诞雪怪与玩具工坊高精 3D 角色渲染实测</strong></a><br>
+<a href="https://x.com/heathergreen/status/2133744060561027374">@heathergreen</a><br>
+<sub><a href="./prompts/mi2-143-festive-holiday-yeti-toy-workshop-3d-character.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-143">调用 API →</a> · 16:9 · Photorealism</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-155-vintage-stage-performer-plush-mascot-studio-photo.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-155-stabletom-a3bcf50f2348.webp" alt="复古舞台魔术师与毛绒吉祥物棚拍实景写实图" width="100%" /></a><br>
+<a href="./prompts/mi2-155-vintage-stage-performer-plush-mascot-studio-photo.md"><strong>复古舞台魔术师与毛绒吉祥物棚拍实景写实图</strong></a><br>
+<a href="https://x.com/StableTom/status/2133694428900659257">@StableTom</a><br>
+<sub><a href="./prompts/mi2-155-vintage-stage-performer-plush-mascot-studio-photo.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-155">调用 API →</a> · 16:9 · Photorealism</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mi2-199-indonesian-creator-first-impression-visual-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-199-papahyungyt-f37ce82b9626.webp" alt="印尼创作者 Muse Image 2 惊艳初测视觉样图" width="100%" /></a><br>
+<a href="./prompts/mi2-199-indonesian-creator-first-impression-visual-showcase.md"><strong>印尼创作者 Muse Image 2 惊艳初测视觉样图</strong></a><br>
+<a href="https://x.com/PapaHyungYT/status/2133447485037359143">@PapaHyungYT</a><br>
+<sub><a href="./prompts/mi2-199-indonesian-creator-first-impression-visual-showcase.md">提示词</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-card-mi2-199">调用 API →</a> · 16:9 · Photorealism</sub>
 </td>
 </tr>
 </table>
+
+上方精选 **33** 张高清实测图（包含全部 6 张封面原图，同行纵横比严格对齐），点击任意卡片直达完整提示词与 cURL；下方可展开全部 **213** 条索引表（[下载 data/cases.json](./data/cases.json)）。
+
+<a id="all-prompts"></a>
 
 <details>
 <summary><strong>展开查看全部 213 条 Muse Image 2 完整索引表</strong></summary>
@@ -270,19 +279,19 @@
 | `mi2-03` | 官方上线样片：Muse Image 2 与 Video 2 | [@hjshah9](https://x.com/hjshah9/status/2133344301606441077) | Official Launch | `16:9` | [详情](./prompts/mi2-03-official-launch-showcase-muse-image-2.md) |
 | `mi2-04` | Arena.ai 图像榜头部排名与低成本表现 | [@arena](https://x.com/arena/status/2133339114162512208) | Benchmark Leaderboard | `16:9` | [详情](./prompts/mi2-04-arena-ai-image-arena-top-tier.md) |
 | `mi2-05` | 保留自然发际线与脸型结构的精准换脸实测 | [@TomLikesRobots](https://x.com/TomLikesRobots/status/2133516805977055387) | Photo Edit | `16:9` | [详情](./prompts/mi2-05-precision-face-swap-preserving-natural-hairline.md) |
-| `mi2-06` | 柔和自然光写实人物肖像生成实测 | [@hinakelos](https://x.com/hinakelos/status/2133543703654625528) | Photorealism | `16:9` | [详情](./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md) |
-| `mi2-07` | 雪夜商店街深红大衣双参考图融合实测 | [@taa0802](https://x.com/taa0802/status/2133503721560748498) | Infographic & Text | `16:9` | [详情](./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md) |
+| `mi2-06` | 柔和自然光写实人物肖像生成实测 | [@hinakelos](https://x.com/hinakelos/status/2133543703654625528) | Photorealism | `3:4` | [详情](./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md) |
+| `mi2-07` | 雪夜商店街深红大衣双参考图融合实测 | [@taa0802](https://x.com/taa0802/status/2133503721560748498) | Infographic & Text | `9:16` | [详情](./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md) |
 | `mi2-08` | 从单点生成到闭环创作工作流深度解读 | [@U9gjt](https://x.com/U9gjt/status/2133383317089353898) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-08-closed-loop-ai-creative-workflow-analysis.md) |
-| `mi2-09` | 文生图排版细节与画面锐度实测 | [@JinoSabu1999](https://x.com/JinoSabu1999/status/2133384197771571521) | Infographic & Text | `16:9` | [详情](./prompts/mi2-09-text-to-image-typography-detail-fidelity.md) |
+| `mi2-09` | 文生图排版细节与画面锐度实测 | [@JinoSabu1999](https://x.com/JinoSabu1999/status/2133384197771571521) | Infographic & Text | `4:3` | [详情](./prompts/mi2-09-text-to-image-typography-detail-fidelity.md) |
 | `mi2-10` | 解决 YouTube 创作者跨镜头角色一致性痛点 | [@Braintivity_X](https://x.com/Braintivity_X/status/2133549166672458051) | Photo Edit | `16:9` | [详情](./prompts/mi2-10-solving-multi-shot-character-consistency-for.md) |
-| `mi2-11` | 中文海报排版、写实手部、计数与信息图 4 组实测 | [@timliu92](https://x.com/timliu92/status/2133424287424164341) | Photorealism | `16:9` | [详情](./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md) |
+| `mi2-11` | 中文海报排版、写实手部、计数与信息图 4 组实测 | [@timliu92](https://x.com/timliu92/status/2133424287424164341) | Photorealism | `4:3` | [详情](./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md) |
 | `mi2-12` | 雨夜便利店跨镜头人物与声线连贯实操指南 | [@Viho_Huangg](https://x.com/Viho_Huangg/status/2133496957859725430) | Infographic & Text | `16:9` | [详情](./prompts/mi2-12-rainy-convenience-store-multi-clip-continuity.md) |
 | `mi2-13` | 美分级超低生图单价带来的高频创意迭代策略 | [@mhykhael](https://x.com/mhykhael/status/2133510015428473005) | Stylized Art | `16:9` | [详情](./prompts/mi2-13-rapid-iteration-economics-at-sub-cent.md) |
-| `mi2-14` | 仅切换季节而 100% 锁定招牌文字精准编辑 | [@XXmanPrompts](https://x.com/XXmanPrompts/status/2133444874309648871) | Infographic & Text | `16:9` | [详情](./prompts/mi2-14-season-only-edit-while-locking-street.md) |
+| `mi2-14` | 仅切换季节而 100% 锁定招牌文字精准编辑 | [@XXmanPrompts](https://x.com/XXmanPrompts/status/2133444874309648871) | Infographic & Text | `3:4` | [详情](./prompts/mi2-14-season-only-edit-while-locking-street.md) |
 | `mi2-15` | AI 视觉发布速报：Muse Video 2 与 Image 2 登顶 | [@aiZttt__](https://x.com/aiZttt__/status/2133399154122764384) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-15-ai-media-release-roundup-muse-video.md) |
 | `mi2-16` | 视频续写与精准换装编辑能力实测解析 | [@CrisSL0617](https://x.com/CrisSL0617/status/2133554484886265994) | Infographic & Text | `16:9` | [详情](./prompts/mi2-16-video-extension-targeted-outfit-editing-breakdown.md) |
 | `mi2-17` | 以假乱真的手写字体质感渲染实测 | [@rishabhxAi](https://x.com/rishabhxAi/status/2133334751096528979) | Infographic & Text | `16:9` | [详情](./prompts/mi2-17-hyper-realistic-handwritten-note-typography-test.md) |
-| `mi2-18` | 杂志级视觉风格与光影一致性研究 | [@Jaidcel](https://x.com/Jaidcel/status/2133441843685917022) | Photo Edit | `16:9` | [详情](./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md) |
+| `mi2-18` | 杂志级视觉风格与光影一致性研究 | [@Jaidcel](https://x.com/Jaidcel/status/2133441843685917022) | Photo Edit | `4:3` | [详情](./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md) |
 | `mi2-19` | 代际跃升：同提示词自动排版与画质对比 | [@eiji_who](https://x.com/eiji_who/status/2133535242778780126) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-19-generational-leap-same-prompt-layout-quality.md) |
 | `mi2-20` | 写实人像布光与皮肤纹理实测 | [@nxrskyz](https://x.com/nxrskyz/status/2133409275326410867) | Photorealism | `16:9` | [详情](./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md) |
 | `mi2-21` | 多轮编辑锁脸与自然语言修图能力速览 | [@Node_Park](https://x.com/Node_Park/status/2133356770060034391) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-21-multi-turn-identity-lock-natural-language.md) |
@@ -293,14 +302,14 @@
 | `mi2-26` | 视频与图像生产级 API 成本结构分析 | [@lis1091fu](https://x.com/lis1091fu/status/2133527376583709067) | Photo Edit | `16:9` | [详情](./prompts/mi2-26-api-cost-breakdown-for-video-image.md) |
 | `mi2-27` | 30 秒短视频与高质图像管线的行业影响 | [@xminipopo](https://x.com/xminipopo/status/2133353365388349457) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-27-30-second-short-form-video-image.md) |
 | `mi2-28` | 写实人物同框构图实测 | [@burakbuilds](https://x.com/burakbuilds/status/2133392150469689717) | Photorealism | `16:9` | [详情](./prompts/mi2-28-photorealistic-portrait-composition-experiment.md) |
-| `mi2-29` | 风格化插画完成度与色彩层次实测 | [@AI_Akari_AI](https://x.com/AI_Akari_AI/status/2133488127935426813) | Stylized Art | `16:9` | [详情](./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md) |
+| `mi2-29` | 风格化插画完成度与色彩层次实测 | [@AI_Akari_AI](https://x.com/AI_Akari_AI/status/2133488127935426813) | Stylized Art | `3:4` | [详情](./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md) |
 | `mi2-30` | 从静态生图演进至一体化视频叙事工作流 | [@zabracloud](https://x.com/zabracloud/status/2133472737696026747) | Character Consistency | `16:9` | [详情](./prompts/mi2-30-from-static-image-generation-to-unified.md) |
 | `mi2-31` | 原创角色 Dawnbird 海报设计与动态世界观 | [@Rundudu](https://x.com/Rundudu/status/2133446074903982566) | Infographic & Text | `16:9` | [详情](./prompts/mi2-31-dawnbird-character-posters-animated-worldbuilding.md) |
 | `mi2-32` | 营销素材完整闭环：Image 2 联动 Video 2 | [@vadimchoi](https://x.com/vadimchoi/status/2133460380412444689) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-32-closed-loop-marketing-pipeline-image-2.md) |
 | `mi2-33` | 对话内直出结构化阿拉伯语信息图设计 | [@Als3ditec](https://x.com/Als3ditec/status/2133458422544691363) | Infographic & Text | `16:9` | [详情](./prompts/mi2-33-arabic-infographic-layout-generated-inside-chat.md) |
 | `mi2-34` | 五个月逆袭 Arena 三榜第一与超低生图单价 | [@chlovelyn](https://x.com/chlovelyn/status/2133484846605345027) | Image -> Video Workflow | `16:9` | [详情](./prompts/mi2-34-triple-arena-1-comeback-sub-cent.md) |
 | `mi2-35` | Muse Image 2 与 Video 2 联动上手实测 | [@dalao10944075](https://x.com/dalao10944075/status/2133372298120114402) | Photo Edit | `16:9` | [详情](./prompts/mi2-35-hands-on-dual-test-of-muse.md) |
-| `mi2-36` | 高清晰度写实渲染初体验 | [@DylanBishopX](https://x.com/DylanBishopX/status/2133372877068226650) | Photorealism | `16:9` | [详情](./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md) |
+| `mi2-36` | 高清晰度写实渲染初体验 | [@DylanBishopX](https://x.com/DylanBishopX/status/2133372877068226650) | Photorealism | `3:4` | [详情](./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md) |
 | `mi2-37` | 写实表现与提示词遵循度盲测点评 | [@ImageGardener](https://x.com/ImageGardener/status/2133468912540954726) | Photorealism | `16:9` | [详情](./prompts/mi2-37-photorealism-prompt-adherence-blind-evaluation.md) |
 | `mi2-38` | 发布全景速览：规格、权威榜单与 API 价格 | [@qinmeng827](https://x.com/qinmeng827/status/2133416906832891904) | Infographic & Text | `16:9` | [详情](./prompts/mi2-38-release-summary-specs-benchmarks-api-pricing.md) |
 | `mi2-39` | 《光之图鉴》75 组窗边木漏日与四季光影精选 | [@uniyume](https://x.com/uniyume/status/2133767198573244791) | Stylized Art | `3:4` | [详情](./prompts/mi2-39-encyclopedia-of-light-75-curated-muse-image.md) |
@@ -481,19 +490,64 @@
 
 </details>
 
-<a name="beatapi-official-resources"></a>
+<details>
 
-## BeatAPI 官方资源与 6 仓开发生态
+<summary><strong>展开查看排行榜成绩、规格对比、Muse Image 2 → Video 2 闭环与接入示例</strong></summary>
 
-- **[Muse Image 2 API 官网商业页（$0.008/张 · 10 图编辑 0 加价）](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-image-api)**
-- [Muse Image 2 API 文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-image-docs)
-- [BeatAPI 快速上手文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-quick-guide)
-- [BeatAPI 实时价格表](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-pricing)
-- [BeatAPI 控制台（创建 API Key）](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-dashboard)
+### 公开独立图像盲测成绩（2026 年 12 月发布窗口实测）
 
-- [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) — 213 条 Muse Image 2 X 案例、永久 R2 视觉画廊与 cURL 详情页
-- [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) — 姊妹仓 — 214 条 Muse Video 2 X 案例（$0.01/秒，比官方省 87.5%）
-- [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) — Python / Node.js / TypeScript / cURL 起步包
+- **Arena.ai Image Arena（`muse-image-2`）**：**多图编辑 #4**（Elo `1,480 ± 6`）、**单图编辑 #7**（Elo `1,459 ± 7`）、**文生图 #7**（Elo `1,368 ± 8`）。
+- **低成本关键帧先行闭环**：用 **`$0.008/张`** 先锁死角色、商品、文字海报与镜头构图，再将成图喂入 `muse-video-2`（`$0.01/秒`）生成带声大片，大幅降低视频试错成本。
+
+### 为什么通过 BeatAPI 调用 Muse Image 2
+
+| 核心能力 | Meta Muse Image 2 (`muse-image-2`) @ BeatAPI |
+| --- | --- |
+| **BeatAPI 接口** | `POST https://api.beatapi.io/v1/images/tasks` |
+| **BeatAPI 公开价格** | **`$0.008 / 张`**（全部 6 种画幅统一一口价）— [实时价格表](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-intro-pricing) |
+| **对比 Meta 官方 API** | **直省 20%**（Meta 官方 `$0.01/张`） |
+| **多图参考编辑** | `images`：`1`–`10` 条公开 HTTPS 图链（≤40 MB，**0 加价**；注意字段名为 `images`） |
+| **支持画幅** | `auto`（默认）、`1:1`、`16:9`、`9:16`、`4:3`、`3:4` |
+| **输出规格** | 每次异步任务输出 1 张高像素原生尺寸图片（`GET /v1/tasks/{task_id}` 轮询） |
+| **失败退款保障** | **100% 失败退款**：单任务失败退回该任务预留金额；链式流程中已成功步骤单独计费，最终结算以 `data.usage` 为准 |
+
+### Muse Image 2 -> Muse Video 2 黄金闭环（10 秒成片仅 `$0.108`）
+
+1. 先用 **`muse-image-2`**（**`$0.008/张`**，支持最多 10 张 `images` 0 加价参考编辑）精准锁死角色、商品与美术关键帧。
+2. 将返回的 HTTPS `output.url` 直接传入 **`muse-video-2`** 的 `reference_images` 字段生成 4–30 秒 720p 原生同步音频大片（详见 [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) 与 [Muse Video 2 API](https://beatapi.io/muse-video-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-intro-video-api)）。
+3. 本地参考图可先经 `POST https://api.beatapi.io/v1/files` 上传获取公网 URL，配合 `Idempotency-Key`（24h 防重扣）与 `GET https://api.beatapi.io/v1/tasks/{task_id}` 轮询或 `callback_url` Webhook 完成生产级接入。
+
+### 快速接入（`curl`）
+
+前往 [BeatAPI 控制台](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-intro-dashboard) 获取 API Key，完整参数见 [Muse Image 2 API 文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-intro-docs)：
+
+```bash
+curl --request POST \
+  --url https://api.beatapi.io/v1/images/tasks \
+  --header "Authorization: Bearer $BEATAPI_API_KEY" \
+  --header "Content-Type: application/json" \
+  --header "Idempotency-Key: $(uuidgen)" \
+  --data '{
+    "model": "muse-image-2",
+    "prompt": "Warm candlelit Parisian bistro editorial portrait, shallow depth of field, 35mm film grain, crisp natural skin texture.",
+    "aspect_ratio": "9:16"
+  }'
+```
+
+</details>
+
+<a id="beatapi-official-resources"></a>
+
+## 官方资源、开发生态与快速通道
+
+- **[Muse Image 2 API 商业页（$0.008/张 · 10 图编辑 0 加价）](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-image-api)** · [快速上手文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-quick-guide) · [API 参考文档](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-image-docs) · [实时价格表](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-pricing) · [控制台获取 Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=zh-footer-dashboard)
+- **[RapidAPI Hub](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)** — BeatAPI 官方 RapidAPI 接入通道
+
+- [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) — 本仓 — 213 条纯 Muse Image 2 X 案例、永久 R2 视觉画廊与 cURL 详情页
+- [`BeatAPI/awesome-muse-video-2-prompts`](https://github.com/BeatAPI/awesome-muse-video-2-prompts) — 姊妹仓 — 214 条纯 Muse Video 2 X 案例（$0.01/秒，比官方省 87.5%）
+- [`BeatAPI/muse-video-2-api`](https://github.com/BeatAPI/muse-video-2-api) — 生产级 API 起步包（Python / Node.js / TypeScript / cURL）
 - [`BeatAPI/muse-video-2-mcp`](https://github.com/BeatAPI/muse-video-2-mcp) — 面向 AI Agent 的 MCP Server
 - [`BeatAPI/n8n-nodes-muse-video-2`](https://github.com/BeatAPI/n8n-nodes-muse-video-2) — n8n 自动化节点与工作流模板
 - [`BeatAPI/comfyui-muse-video-2`](https://github.com/BeatAPI/comfyui-muse-video-2) — ComfyUI 自定义节点（图转视频链路）
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)

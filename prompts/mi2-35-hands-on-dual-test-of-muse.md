@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-35` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photo Edit` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@dalao10944075](https://x.com/dalao10944075/status/2133372298120114402)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-35-hands-on-dual-test-of-muse) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-35-hands-on-dual-test-of-muse) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/dalao10944075/status/2133372298120114402)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-35) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-35) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-35) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-35) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/dalao10944075/status/2133372298120114402)
 
-<a href="https://x.com/dalao10944075/status/2133372298120114402"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-35-dalao10944075-73b3d891a00e.webp" alt="Hands-On Dual Test of Muse Image 2 &amp; Video 2" width="100%" /></a>
+<a href="https://x.com/dalao10944075/status/2133372298120114402"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-35-dalao10944075-73b3d891a00e.webp" alt="Hands-On Dual Test of Muse Image 2 &amp; Video 2" width="100%" /></a>
 
 ## Technical Notes
 

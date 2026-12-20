@@ -1,10 +1,10 @@
 # High-Clarity Photorealistic Render First Look
 
-> **ID**: `mi2-36` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photorealism` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@DylanBishopX](https://x.com/DylanBishopX/status/2133372877068226650)
+> **ID**: `mi2-36` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Photorealism` · **Aspect Ratio**: `3:4` · **Date**: `2026-12-17` · **Author**: [@DylanBishopX](https://x.com/DylanBishopX/status/2133372877068226650)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-36-high-clarity-photorealistic-render-first-look) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-36-high-clarity-photorealistic-render-first-look) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/DylanBishopX/status/2133372877068226650)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-36) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-36) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-36) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-36) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/DylanBishopX/status/2133372877068226650)
 
-<a href="https://x.com/DylanBishopX/status/2133372877068226650"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-36-dylanbishopx-c267fcc93ebc.webp" alt="High-Clarity Photorealistic Render First Look" width="100%" /></a>
+<a href="https://x.com/DylanBishopX/status/2133372877068226650"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-36-dylanbishopx-c267fcc93ebc.webp" alt="High-Clarity Photorealistic Render First Look" width="100%" /></a>
 
 ## Technical Notes
 
@@ -35,7 +35,7 @@ curl --request POST \
   --data '{
   "model": "muse-image-2",
   "prompt": "Photorealistic 16:9 editorial photograph inspired by '"'"'High-Clarity Photorealistic Render First Look'"'"': natural skin texture, authentic lens depth of field, physically plausible light falloff, and true-to-life material reflections.",
-  "aspect_ratio": "16:9"
+  "aspect_ratio": "3:4"
 }'
 ```
 

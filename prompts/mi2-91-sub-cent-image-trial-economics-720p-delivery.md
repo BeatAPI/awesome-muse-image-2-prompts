@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-91` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `4:3` · **Date**: `2026-12-18` · **Author**: [@chenYijl](https://x.com/chenYijl/status/2133825229302735319)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-91-sub-cent-image-trial-economics-720p-delivery) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-91-sub-cent-image-trial-economics-720p-delivery) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/chenYijl/status/2133825229302735319)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-91) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-91) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-91) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-91) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/chenYijl/status/2133825229302735319)
 
-<a href="https://x.com/chenYijl/status/2133825229302735319"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-91-chenyijl-64c5a4277ff5.webp" alt="Sub-Cent Image Trial Economics &amp; 720p Delivery Assessment" width="100%" /></a>
+<a href="https://x.com/chenYijl/status/2133825229302735319"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-91-chenyijl-64c5a4277ff5.webp" alt="Sub-Cent Image Trial Economics &amp; 720p Delivery Assessment" width="100%" /></a>
 
 ## Technical Notes
 

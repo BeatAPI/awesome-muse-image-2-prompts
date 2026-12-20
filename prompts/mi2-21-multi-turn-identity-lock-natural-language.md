@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-21` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Image -> Video Workflow` · **Aspect Ratio**: `16:9` · **Date**: `2026-12-17` · **Author**: [@Node_Park](https://x.com/Node_Park/status/2133356770060034391)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-21-multi-turn-identity-lock-natural-language) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-21-multi-turn-identity-lock-natural-language) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/Node_Park/status/2133356770060034391)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-21) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-21) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-21) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-21) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/Node_Park/status/2133356770060034391)
 
-<a href="https://x.com/Node_Park/status/2133356770060034391"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-21-node_park-c7c05a3fb006.webp" alt="Multi-Turn Identity Lock &amp; Natural-Language Edit Overview" width="100%" /></a>
+<a href="https://x.com/Node_Park/status/2133356770060034391"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-21-node_park-c7c05a3fb006.webp" alt="Multi-Turn Identity Lock &amp; Natural-Language Edit Overview" width="100%" /></a>
 
 ## Technical Notes
 

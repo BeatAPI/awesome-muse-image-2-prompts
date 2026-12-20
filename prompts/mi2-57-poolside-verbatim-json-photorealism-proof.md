@@ -2,9 +2,9 @@
 
 > **ID**: `mi2-57` · **Model**: `Muse Image 2` (`muse-image-2`) · **Category**: `Infographic & Text` · **Aspect Ratio**: `9:16` · **Date**: `2026-12-20` · **Author**: [@SSGREAPER_](https://x.com/SSGREAPER_/status/2134532919591137493)
 
-[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-57-poolside-verbatim-json-photorealism-proof) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-57-poolside-verbatim-json-photorealism-proof) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/SSGREAPER_/status/2134532919591137493)
+[Back to Gallery](../README.md) · [Run on BeatAPI ($0.008/img)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-mi2-57) · [Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-pricing-mi2-57) · [API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-docs-mi2-57) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=detail&utm_campaign=awesome-muse-image-2-prompts&utm_content=detail-dash-mi2-57) · [Sister Gallery: Muse Video 2](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Original X Post](https://x.com/SSGREAPER_/status/2134532919591137493)
 
-<a href="https://x.com/SSGREAPER_/status/2134532919591137493"><img src="https://cdn.beatapi.io/prompt-gallery/muse-video-2/thumbs/mi2-57-ssgreaper_-0cbdb1ccaf40.webp" alt="Poolside Verbatim-JSON Photorealism Proof" width="100%" /></a>
+<a href="https://x.com/SSGREAPER_/status/2134532919591137493"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-57-ssgreaper_-0cbdb1ccaf40.webp" alt="Poolside Verbatim-JSON Photorealism Proof" width="100%" /></a>
 
 ## Technical Notes
 
