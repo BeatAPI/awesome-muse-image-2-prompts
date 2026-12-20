@@ -1,10 +1,10 @@
-<p align="center"><a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Image 2 Prompts by BeatAPI" width="100%" /></a></p>
+<p align="center"><a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-hero"><img src="./assets/readme-hero.webp" alt="Awesome Muse Image 2 Prompts by BeatAPI" width="100%" /></a></p>
 
 # Awesome Muse Image 2 Prompts
 
 **Meta Muse Image 2** prompt gallery curated by [BeatAPI](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-lead-brand) (**213 verified X cases · permanent R2 previews**) — **`$0.008/img`** flat, **10-image edit `$0` surcharge**, **20% off** Meta list, 100% failed-task refund.
 
-[**Use API ($0.008/img)**](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-nav-image-api) · [**Pricing (20% Off)**](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-nav-pricing) · [**API Docs**](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-nav-image-docs) · [**Get API Key**](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-nav-dashboard) · [**RapidAPI**](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) · [Browse all 213](#all-prompts) · [Sister Repo: Muse Video 2 (214)](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Simplified Chinese](./README.zh-CN.md)
+[**Live Prompt Gallery**](https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-nav-gallery) · [**Use API ($0.008/img)**](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-nav-image-api) · [**Pricing (20% Off)**](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-nav-pricing) · [**API Docs**](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-nav-image-docs) · [**Get API Key**](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-nav-dashboard) · [**RapidAPI**](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi) · [Browse all 213](#all-prompts) · [Sister Repo: Muse Video 2 (214)](https://github.com/BeatAPI/awesome-muse-video-2-prompts) · [Simplified Chinese](./README.zh-CN.md)
 
 **Watch Live Test (YouTube):** [Muse Image 2 API: $0.008 Pricing, Text & 10-Image Edit Live Test](https://www.youtube.com/watch?v=APan4yUcGqQ)
 
@@ -20,19 +20,19 @@
 <a href="./prompts/mi2-124-crimson-gold-cyber-geisha-haute-couture-concept.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-124-calor1038-255002dc8d69.webp" alt="Crimson &amp; Gold Cyber-Geisha Haute Couture Concept Portrait" width="100%" /></a><br>
 <a href="./prompts/mi2-124-crimson-gold-cyber-geisha-haute-couture-concept.md"><strong>Crimson &amp; Gold Cyber-Geisha Haute Couture Concept Portrait</strong></a><br>
 <a href="https://x.com/calor1038/status/2134286582752387351">@calor1038</a><br>
-<sub><a href="./prompts/mi2-124-crimson-gold-cyber-geisha-haute-couture-concept.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-124">Try API →</a> · 3:4 · Photorealism</sub>
+<sub><a href="./prompts/mi2-124-crimson-gold-cyber-geisha-haute-couture-concept.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-124">Gallery →</a> · 3:4 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-36-dylanbishopx-c267fcc93ebc.webp" alt="High-Clarity Photorealistic Render First Look" width="100%" /></a><br>
 <a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md"><strong>High-Clarity Photorealistic Render First Look</strong></a><br>
 <a href="https://x.com/DylanBishopX/status/2133372877068226650">@DylanBishopX</a><br>
-<sub><a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-36">Try API →</a> · 3:4 · Photorealism</sub>
+<sub><a href="./prompts/mi2-36-high-clarity-photorealistic-render-first-look.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-36">Gallery →</a> · 3:4 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-75-ssgreaper_-0e7a7559c42b.webp" alt="Coherent Tribal Tattoo Gamer Portrait (Best of 6 Rolls)" width="100%" /></a><br>
 <a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md"><strong>Coherent Tribal Tattoo Gamer Portrait (Best of 6 Rolls)</strong></a><br>
 <a href="https://x.com/SSGREAPER_/status/2134520526865670344">@SSGREAPER_</a><br>
-<sub><a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-75">Try API →</a> · 3:4 · Photorealism</sub>
+<sub><a href="./prompts/mi2-75-coherent-tribal-tattoo-gamer-portrait-best-of.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-75">Gallery →</a> · 3:4 · Photorealism</sub>
 </td>
 </tr>
 <tr>
@@ -40,19 +40,19 @@
 <a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-160-swiat_ai-39142b9d289e.webp" alt="Warm Candlelit Parisian Bistro Editorial Portrait (9:16)" width="100%" /></a><br>
 <a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md"><strong>Warm Candlelit Parisian Bistro Editorial Portrait (9:16)</strong></a><br>
 <a href="https://x.com/swiat_ai/status/2133609513550828025">@swiat_ai</a><br>
-<sub><a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-160">Try API →</a> · 9:16 · Stylized Art</sub>
+<sub><a href="./prompts/mi2-160-warm-candlelit-parisian-bistro-editorial-portrait-9.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-160">Gallery →</a> · 9:16 · Stylized Art</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-07-taa0802-69414e1c70fb.webp" alt="Snowy Shopping Street Crimson Coat Dual-Reference Edit" width="100%" /></a><br>
 <a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md"><strong>Snowy Shopping Street Crimson Coat Dual-Reference Edit</strong></a><br>
 <a href="https://x.com/taa0802/status/2133503721560748498">@taa0802</a><br>
-<sub><a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-07">Try API →</a> · 9:16 · Infographic &amp; Text</sub>
+<sub><a href="./prompts/mi2-07-snowy-shopping-street-crimson-coat-dual.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-07">Gallery →</a> · 9:16 · Infographic &amp; Text</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-76-autumn-extreme-close-up-keyframe-for-video.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-76-ssgreaper_-b100d7e8bf0e.webp" alt="Autumn Extreme Close-Up Keyframe for Video Animation" width="100%" /></a><br>
 <a href="./prompts/mi2-76-autumn-extreme-close-up-keyframe-for-video.md"><strong>Autumn Extreme Close-Up Keyframe for Video Animation</strong></a><br>
 <a href="https://x.com/SSGREAPER_/status/2134523745125695518">@SSGREAPER_</a><br>
-<sub><a href="./prompts/mi2-76-autumn-extreme-close-up-keyframe-for-video.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-76">Try API →</a> · 9:16 · Image -&gt; Video Workflow</sub>
+<sub><a href="./prompts/mi2-76-autumn-extreme-close-up-keyframe-for-video.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-76">Gallery →</a> · 9:16 · Image -&gt; Video Workflow</sub>
 </td>
 </tr>
 </table>
@@ -67,19 +67,19 @@
 <a href="./prompts/mi2-183-charcoal-grilled-wagyu-steak-hyper-real-food.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-183-chrono_tool-70429fdb8e5e.webp" alt="Charcoal-Grilled Wagyu Steak Hyper-Real Food Photography" width="100%" /></a><br>
 <a href="./prompts/mi2-183-charcoal-grilled-wagyu-steak-hyper-real-food.md"><strong>Charcoal-Grilled Wagyu Steak Hyper-Real Food Photography</strong></a><br>
 <a href="https://x.com/chrono_tool/status/2133512228272046554">@chrono_tool</a><br>
-<sub><a href="./prompts/mi2-183-charcoal-grilled-wagyu-steak-hyper-real-food.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-183">Try API →</a> · 4:3 · Photorealism</sub>
+<sub><a href="./prompts/mi2-183-charcoal-grilled-wagyu-steak-hyper-real-food.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-183">Gallery →</a> · 4:3 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-09-jinosabu1999-d0221705edc3.webp" alt="Text-to-Image Typography &amp; Detail Fidelity Test" width="100%" /></a><br>
 <a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md"><strong>Text-to-Image Typography &amp; Detail Fidelity Test</strong></a><br>
 <a href="https://x.com/JinoSabu1999/status/2133384197771571521">@JinoSabu1999</a><br>
-<sub><a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-09">Try API →</a> · 4:3 · Infographic &amp; Text</sub>
+<sub><a href="./prompts/mi2-09-text-to-image-typography-detail-fidelity.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-09">Gallery →</a> · 4:3 · Infographic &amp; Text</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-91-sub-cent-image-trial-economics-720p-delivery.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-91-chenyijl-64c5a4277ff5.webp" alt="Sub-Cent Image Trial Economics &amp; 720p Delivery Assessment" width="100%" /></a><br>
 <a href="./prompts/mi2-91-sub-cent-image-trial-economics-720p-delivery.md"><strong>Sub-Cent Image Trial Economics &amp; 720p Delivery Assessment</strong></a><br>
 <a href="https://x.com/chenYijl/status/2133825229302735319">@chenYijl</a><br>
-<sub><a href="./prompts/mi2-91-sub-cent-image-trial-economics-720p-delivery.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-91">Try API →</a> · 4:3 · Image -&gt; Video Workflow</sub>
+<sub><a href="./prompts/mi2-91-sub-cent-image-trial-economics-720p-delivery.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-91">Gallery →</a> · 4:3 · Image -&gt; Video Workflow</sub>
 </td>
 </tr>
 <tr>
@@ -87,19 +87,19 @@
 <a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-28-burakbuilds-578c6611558f.webp" alt="Photorealistic Portrait Composition Experiment" width="100%" /></a><br>
 <a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md"><strong>Photorealistic Portrait Composition Experiment</strong></a><br>
 <a href="https://x.com/burakbuilds/status/2133392150469689717">@burakbuilds</a><br>
-<sub><a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-28">Try API →</a> · 16:9 · Photorealism</sub>
+<sub><a href="./prompts/mi2-28-photorealistic-portrait-composition-experiment.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-28">Gallery →</a> · 16:9 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-120-30-second-creative-studio-desktop-editorial-visual.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-120-tuyoupro-2a53b9821da4.webp" alt="30-Second Creative Studio Desktop Editorial Visual" width="100%" /></a><br>
 <a href="./prompts/mi2-120-30-second-creative-studio-desktop-editorial-visual.md"><strong>30-Second Creative Studio Desktop Editorial Visual</strong></a><br>
 <a href="https://x.com/tuyoupro/status/2133372836098273554">@tuyoupro</a><br>
-<sub><a href="./prompts/mi2-120-30-second-creative-studio-desktop-editorial-visual.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-120">Try API →</a> · 16:9 · Photo Edit</sub>
+<sub><a href="./prompts/mi2-120-30-second-creative-studio-desktop-editorial-visual.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-120">Gallery →</a> · 16:9 · Photo Edit</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-46-continuity-first-production-pipeline-image-keyframes-to.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-46-vipxpf-0341bd80d85a.webp" alt="Continuity-First Production Pipeline: Image Keyframes to 30s Video" width="100%" /></a><br>
 <a href="./prompts/mi2-46-continuity-first-production-pipeline-image-keyframes-to.md"><strong>Continuity-First Production Pipeline: Image Keyframes to 30s Video</strong></a><br>
 <a href="https://x.com/vipxpf/status/2134250409451815149">@vipxpf</a><br>
-<sub><a href="./prompts/mi2-46-continuity-first-production-pipeline-image-keyframes-to.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-46">Try API →</a> · 16:9 · Image -&gt; Video Workflow</sub>
+<sub><a href="./prompts/mi2-46-continuity-first-production-pipeline-image-keyframes-to.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-46">Gallery →</a> · 16:9 · Image -&gt; Video Workflow</sub>
 </td>
 </tr>
 </table>
@@ -114,19 +114,19 @@
 <a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-81-ssgreaper_-755c558833c5.webp" alt="Half-Human Half-Origami Paper Sculpture Portrait Replication" width="100%" /></a><br>
 <a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md"><strong>Half-Human Half-Origami Paper Sculpture Portrait Replication</strong></a><br>
 <a href="https://x.com/SSGREAPER_/status/2134532026246328417">@SSGREAPER_</a><br>
-<sub><a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-81">Try API →</a> · 3:4 · Photo Edit</sub>
+<sub><a href="./prompts/mi2-81-half-human-half-origami-paper-sculpture-portrait.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-81">Gallery →</a> · 3:4 · Photo Edit</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-14-season-only-edit-while-locking-street.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-14-xxmanprompts-554154e5dc9f.webp" alt="Season-Only Edit While Locking Street Sign Text" width="100%" /></a><br>
 <a href="./prompts/mi2-14-season-only-edit-while-locking-street.md"><strong>Season-Only Edit While Locking Street Sign Text</strong></a><br>
 <a href="https://x.com/XXmanPrompts/status/2133444874309648871">@XXmanPrompts</a><br>
-<sub><a href="./prompts/mi2-14-season-only-edit-while-locking-street.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-14">Try API →</a> · 3:4 · Infographic &amp; Text</sub>
+<sub><a href="./prompts/mi2-14-season-only-edit-while-locking-street.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-14">Gallery →</a> · 3:4 · Infographic &amp; Text</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-06-hinakelos-4b6e6bf354af.webp" alt="Warm Photorealistic Character Portrait Generation" width="100%" /></a><br>
 <a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md"><strong>Warm Photorealistic Character Portrait Generation</strong></a><br>
 <a href="https://x.com/hinakelos/status/2133543703654625528">@hinakelos</a><br>
-<sub><a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-06">Try API →</a> · 3:4 · Photorealism</sub>
+<sub><a href="./prompts/mi2-06-warm-photorealistic-character-portrait-generation.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-06">Gallery →</a> · 3:4 · Photorealism</sub>
 </td>
 </tr>
 <tr>
@@ -134,19 +134,19 @@
 <a href="./prompts/mi2-19-generational-leap-same-prompt-layout-quality.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-19-eiji_who-29274de83e0c.webp" alt="Generational Leap: Same-Prompt Layout &amp; Quality Upgrade" width="100%" /></a><br>
 <a href="./prompts/mi2-19-generational-leap-same-prompt-layout-quality.md"><strong>Generational Leap: Same-Prompt Layout &amp; Quality Upgrade</strong></a><br>
 <a href="https://x.com/eiji_who/status/2133535242778780126">@eiji_who</a><br>
-<sub><a href="./prompts/mi2-19-generational-leap-same-prompt-layout-quality.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-19">Try API →</a> · 16:9 · Image -&gt; Video Workflow</sub>
+<sub><a href="./prompts/mi2-19-generational-leap-same-prompt-layout-quality.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-19">Gallery →</a> · 16:9 · Image -&gt; Video Workflow</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-20-nxrskyz-303c02aa8813.webp" alt="Photorealistic Portrait Lighting &amp; Texture Showcase" width="100%" /></a><br>
 <a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md"><strong>Photorealistic Portrait Lighting &amp; Texture Showcase</strong></a><br>
 <a href="https://x.com/nxrskyz/status/2133409275326410867">@nxrskyz</a><br>
-<sub><a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-20">Try API →</a> · 16:9 · Photorealism</sub>
+<sub><a href="./prompts/mi2-20-photorealistic-portrait-lighting-texture-showcase.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-20">Gallery →</a> · 16:9 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-10-braintivity_x-1d864a1ce53d.webp" alt="Solving Multi-Shot Character Consistency for YouTube" width="100%" /></a><br>
 <a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md"><strong>Solving Multi-Shot Character Consistency for YouTube</strong></a><br>
 <a href="https://x.com/Braintivity_X/status/2133549166672458051">@Braintivity_X</a><br>
-<sub><a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-10">Try API →</a> · 16:9 · Photo Edit</sub>
+<sub><a href="./prompts/mi2-10-solving-multi-shot-character-consistency-for.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-10">Gallery →</a> · 16:9 · Photo Edit</sub>
 </td>
 </tr>
 </table>
@@ -161,19 +161,19 @@
 <a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-84-ssgreaper_-bb98a4a0eaca.webp" alt="High-Contrast Editorial Typography Poster Portrait" width="100%" /></a><br>
 <a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md"><strong>High-Contrast Editorial Typography Poster Portrait</strong></a><br>
 <a href="https://x.com/SSGREAPER_/status/2134522403627970562">@SSGREAPER_</a><br>
-<sub><a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-84">Try API →</a> · 9:16 · Photo Edit</sub>
+<sub><a href="./prompts/mi2-84-high-contrast-editorial-typography-poster-portrait.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-84">Gallery →</a> · 9:16 · Photo Edit</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-103-vibrant-anime-stylized-collector-storefront-poster-9.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-103-cardmapjp-d327cc310ac7.webp" alt="Vibrant Anime-Stylized Collector Storefront Poster (9:16)" width="100%" /></a><br>
 <a href="./prompts/mi2-103-vibrant-anime-stylized-collector-storefront-poster-9.md"><strong>Vibrant Anime-Stylized Collector Storefront Poster (9:16)</strong></a><br>
 <a href="https://x.com/cardmapjp/status/2133378596454670749">@cardmapjp</a><br>
-<sub><a href="./prompts/mi2-103-vibrant-anime-stylized-collector-storefront-poster-9.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-103">Try API →</a> · 9:16 · Image -&gt; Video Workflow</sub>
+<sub><a href="./prompts/mi2-103-vibrant-anime-stylized-collector-storefront-poster-9.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-103">Gallery →</a> · 9:16 · Image -&gt; Video Workflow</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-145-crisp-anime-morning-broadcast-character-illustration-9.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-145-ai_eris_log-d6573292ae3e.webp" alt="Crisp Anime Morning Broadcast Character Illustration (9:16)" width="100%" /></a><br>
 <a href="./prompts/mi2-145-crisp-anime-morning-broadcast-character-illustration-9.md"><strong>Crisp Anime Morning Broadcast Character Illustration (9:16)</strong></a><br>
 <a href="https://x.com/AI_Eris_Log/status/2133733651057881488">@AI_Eris_Log</a><br>
-<sub><a href="./prompts/mi2-145-crisp-anime-morning-broadcast-character-illustration-9.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-145">Try API →</a> · 9:16 · Infographic &amp; Text</sub>
+<sub><a href="./prompts/mi2-145-crisp-anime-morning-broadcast-character-illustration-9.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-145">Gallery →</a> · 9:16 · Infographic &amp; Text</sub>
 </td>
 </tr>
 <tr>
@@ -181,19 +181,19 @@
 <a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-11-timliu92-f554072a36c0.webp" alt="Chinese Poster, Hand Realism, Counting &amp; Infographic Test" width="100%" /></a><br>
 <a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md"><strong>Chinese Poster, Hand Realism, Counting &amp; Infographic Test</strong></a><br>
 <a href="https://x.com/timliu92/status/2133424287424164341">@timliu92</a><br>
-<sub><a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-11">Try API →</a> · 4:3 · Photorealism</sub>
+<sub><a href="./prompts/mi2-11-chinese-poster-hand-realism-counting-infographic.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-11">Gallery →</a> · 4:3 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-127-midday-planetarium-4-panel-japanese-manga-page.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-127-riddi0908-69f00ada227e.webp" alt="Midday Planetarium 4-Panel Japanese Manga Page" width="100%" /></a><br>
 <a href="./prompts/mi2-127-midday-planetarium-4-panel-japanese-manga-page.md"><strong>Midday Planetarium 4-Panel Japanese Manga Page</strong></a><br>
 <a href="https://x.com/riddi0908/status/2134129098024722941">@riddi0908</a><br>
-<sub><a href="./prompts/mi2-127-midday-planetarium-4-panel-japanese-manga-page.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-127">Try API →</a> · 4:3 · Photorealism</sub>
+<sub><a href="./prompts/mi2-127-midday-planetarium-4-panel-japanese-manga-page.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-127">Gallery →</a> · 4:3 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-18-jaidcel-46e643b47c7f.webp" alt="Editorial Visual Style &amp; Lighting Consistency Study" width="100%" /></a><br>
 <a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md"><strong>Editorial Visual Style &amp; Lighting Consistency Study</strong></a><br>
 <a href="https://x.com/Jaidcel/status/2133441843685917022">@Jaidcel</a><br>
-<sub><a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-18">Try API →</a> · 4:3 · Photo Edit</sub>
+<sub><a href="./prompts/mi2-18-editorial-visual-style-lighting-consistency-study.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-18">Gallery →</a> · 4:3 · Photo Edit</sub>
 </td>
 </tr>
 </table>
@@ -208,19 +208,19 @@
 <a href="./prompts/mi2-96-floating-whale-island-architectural-fantasy-zero-direction.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-96-mukuarchives-739dd34f38de.webp" alt="Floating Whale Island Architectural Fantasy (Zero-Direction Prompt)" width="100%" /></a><br>
 <a href="./prompts/mi2-96-floating-whale-island-architectural-fantasy-zero-direction.md"><strong>Floating Whale Island Architectural Fantasy (Zero-Direction Prompt)</strong></a><br>
 <a href="https://x.com/mukuarchives/status/2134512383045599440">@mukuarchives</a><br>
-<sub><a href="./prompts/mi2-96-floating-whale-island-architectural-fantasy-zero-direction.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-96">Try API →</a> · 9:16 · Photorealism</sub>
+<sub><a href="./prompts/mi2-96-floating-whale-island-architectural-fantasy-zero-direction.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-96">Gallery →</a> · 9:16 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-55-levitating-sorceress-over-cloud-sea-with-circling.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-55-ssgreaper_-28a05bed03ac.webp" alt="Levitating Sorceress Over Cloud Sea With Circling Cranes" width="100%" /></a><br>
 <a href="./prompts/mi2-55-levitating-sorceress-over-cloud-sea-with-circling.md"><strong>Levitating Sorceress Over Cloud Sea With Circling Cranes</strong></a><br>
 <a href="https://x.com/SSGREAPER_/status/2134521053510807824">@SSGREAPER_</a><br>
-<sub><a href="./prompts/mi2-55-levitating-sorceress-over-cloud-sea-with-circling.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-55">Try API →</a> · 9:16 · Stylized Art</sub>
+<sub><a href="./prompts/mi2-55-levitating-sorceress-over-cloud-sea-with-circling.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-55">Gallery →</a> · 9:16 · Stylized Art</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-64-adventure-game-4-character-keyframe-sheet-for.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-64-emmyb0y-37ea5f89ead3.webp" alt="Adventure Game 4-Character Keyframe Sheet for 10s Animation" width="100%" /></a><br>
 <a href="./prompts/mi2-64-adventure-game-4-character-keyframe-sheet-for.md"><strong>Adventure Game 4-Character Keyframe Sheet for 10s Animation</strong></a><br>
 <a href="https://x.com/emmyb0y/status/2134078567789347102">@emmyb0y</a><br>
-<sub><a href="./prompts/mi2-64-adventure-game-4-character-keyframe-sheet-for.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-64">Try API →</a> · 9:16 · Image -&gt; Video Workflow</sub>
+<sub><a href="./prompts/mi2-64-adventure-game-4-character-keyframe-sheet-for.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-64">Gallery →</a> · 9:16 · Image -&gt; Video Workflow</sub>
 </td>
 </tr>
 <tr>
@@ -228,19 +228,19 @@
 <a href="./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-80-ssgreaper_-6472479db262.webp" alt="Cozy Oversized Knit Sweater Anime Still With Three Kittens" width="100%" /></a><br>
 <a href="./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md"><strong>Cozy Oversized Knit Sweater Anime Still With Three Kittens</strong></a><br>
 <a href="https://x.com/SSGREAPER_/status/2134522849176224209">@SSGREAPER_</a><br>
-<sub><a href="./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-80">Try API →</a> · 3:4 · Stylized Art</sub>
+<sub><a href="./prompts/mi2-80-cozy-oversized-knit-sweater-anime-still-with.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-80">Gallery →</a> · 3:4 · Stylized Art</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-29-ai_akari_ai-6c59ca1dd3c6.webp" alt="Stylized Illustration Polish &amp; Color Harmony Test" width="100%" /></a><br>
 <a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md"><strong>Stylized Illustration Polish &amp; Color Harmony Test</strong></a><br>
 <a href="https://x.com/AI_Akari_AI/status/2133488127935426813">@AI_Akari_AI</a><br>
-<sub><a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-29">Try API →</a> · 3:4 · Stylized Art</sub>
+<sub><a href="./prompts/mi2-29-stylized-illustration-polish-color-harmony-test.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-29">Gallery →</a> · 3:4 · Stylized Art</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-83-collectible-resin-statue-mockup-with-engraved-front.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-83-ssgreaper_-c9f65fbecbea.webp" alt="Collectible Resin Statue Mockup With Engraved Front Plaque" width="100%" /></a><br>
 <a href="./prompts/mi2-83-collectible-resin-statue-mockup-with-engraved-front.md"><strong>Collectible Resin Statue Mockup With Engraved Front Plaque</strong></a><br>
 <a href="https://x.com/SSGREAPER_/status/2134523299044749400">@SSGREAPER_</a><br>
-<sub><a href="./prompts/mi2-83-collectible-resin-statue-mockup-with-engraved-front.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-83">Try API →</a> · 3:4 · Stylized Art</sub>
+<sub><a href="./prompts/mi2-83-collectible-resin-statue-mockup-with-engraved-front.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-83">Gallery →</a> · 3:4 · Stylized Art</sub>
 </td>
 </tr>
 <tr>
@@ -248,19 +248,19 @@
 <a href="./prompts/mi2-143-festive-holiday-yeti-toy-workshop-3d-character.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-143-heathergreen-b9723ca7ae96.webp" alt="Festive Holiday Yeti &amp; Toy Workshop 3D Character Scene" width="100%" /></a><br>
 <a href="./prompts/mi2-143-festive-holiday-yeti-toy-workshop-3d-character.md"><strong>Festive Holiday Yeti &amp; Toy Workshop 3D Character Scene</strong></a><br>
 <a href="https://x.com/heathergreen/status/2133744060561027374">@heathergreen</a><br>
-<sub><a href="./prompts/mi2-143-festive-holiday-yeti-toy-workshop-3d-character.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-143">Try API →</a> · 16:9 · Photorealism</sub>
+<sub><a href="./prompts/mi2-143-festive-holiday-yeti-toy-workshop-3d-character.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-143">Gallery →</a> · 16:9 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-155-vintage-stage-performer-plush-mascot-studio-photo.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-155-stabletom-a3bcf50f2348.webp" alt="Vintage Stage Performer &amp; Plush Mascot Studio Photo" width="100%" /></a><br>
 <a href="./prompts/mi2-155-vintage-stage-performer-plush-mascot-studio-photo.md"><strong>Vintage Stage Performer &amp; Plush Mascot Studio Photo</strong></a><br>
 <a href="https://x.com/StableTom/status/2133694428900659257">@StableTom</a><br>
-<sub><a href="./prompts/mi2-155-vintage-stage-performer-plush-mascot-studio-photo.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-155">Try API →</a> · 16:9 · Photorealism</sub>
+<sub><a href="./prompts/mi2-155-vintage-stage-performer-plush-mascot-studio-photo.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-155">Gallery →</a> · 16:9 · Photorealism</sub>
 </td>
 <td width="33%" valign="top">
 <a href="./prompts/mi2-199-indonesian-creator-first-impression-visual-showcase.md"><img src="https://cdn.beatapi.io/prompt-gallery/muse-image-2/thumbs/mi2-199-papahyungyt-f37ce82b9626.webp" alt="Indonesian Creator First Impression Visual Showcase" width="100%" /></a><br>
 <a href="./prompts/mi2-199-indonesian-creator-first-impression-visual-showcase.md"><strong>Indonesian Creator First Impression Visual Showcase</strong></a><br>
 <a href="https://x.com/PapaHyungYT/status/2133447485037359143">@PapaHyungYT</a><br>
-<sub><a href="./prompts/mi2-199-indonesian-creator-first-impression-visual-showcase.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-199">Try API →</a> · 16:9 · Photorealism</sub>
+<sub><a href="./prompts/mi2-199-indonesian-creator-first-impression-visual-showcase.md">Prompt</a> · <a href="https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=card&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-card-mi2-199">Gallery →</a> · 16:9 · Photorealism</sub>
 </td>
 </tr>
 </table>
@@ -541,6 +541,7 @@ curl --request POST \
 ## Official Resources & 6-Repo Ecosystem
 
 - **[Muse Image 2 API ($0.008/img · 10-Image Edit $0 Surcharge)](https://beatapi.io/muse-image-2-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-footer-image-api)** · [Quick Guide](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-footer-quick-guide) · [API Reference](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-footer-image-docs) · [Live Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-footer-pricing) · [Get API Key](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-footer-dashboard)
+- **[BeatAPI Live Muse Image 2 Prompt Gallery](https://beatapi.io/muse-image-2-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-footer-gallery)**
 - **[RapidAPI Hub](https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi)** — official BeatAPI access channel on RapidAPI Hub
 
 - [`BeatAPI/awesome-muse-image-2-prompts`](https://github.com/BeatAPI/awesome-muse-image-2-prompts) — This repo — 213 verified Muse Image 2 X cases, permanent R2 visual wall & copy-ready cURL pages
