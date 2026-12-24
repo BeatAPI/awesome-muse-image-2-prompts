@@ -13,8 +13,8 @@ const SITE_GALLERY_LIVE = true;
 const REPO_SLUG = 'awesome-muse-image-2-prompts';
 const SITE_API_URL = 'https://beatapi.io/muse-image-2-api';
 const SITE_GALLERY_URL = 'https://beatapi.io/muse-image-2-prompts';
-const SITE_DOCS_URL = 'https://docs.beatapi.io/api-reference/image-api/muse-image-2';
-const SITE_QUICK_GUIDE_URL = 'https://docs.beatapi.io/quick-guide';
+const SITE_DOCS_URL = 'https://beatapi.io/docs/api-reference/image-api/muse-image-2';
+const SITE_QUICK_GUIDE_URL = 'https://beatapi.io/docs/quick-guide';
 const SITE_PRICING_URL = 'https://beatapi.io/pricing';
 const SITE_DASHBOARD_URL = 'https://beatapi.io/dashboard';
 const RAPIDAPI_URL = 'https://rapidapi.com/kh844257437/api/muse-video-2-muse-image-2-api-by-beatapi';
@@ -523,7 +523,7 @@ async function main() {
     throw new Error('Generated English README.md must not contain Han characters.');
   }
   if (readmeEn.includes(REDIRECT_DOCS_URL) || readmeZh.includes(REDIRECT_DOCS_URL)) {
-    throw new Error('Redirecting docs portal URL found; use https://docs.beatapi.io/quick-guide instead.');
+    throw new Error('Redirecting docs portal URL found; use https://beatapi.io/docs/quick-guide instead.');
   }
   if (!SITE_GALLERY_LIVE && (readmeEn.includes('beatapi.io/muse-image-2-prompts') || readmeZh.includes('beatapi.io/muse-image-2-prompts'))) {
     throw new Error('SITE_GALLERY_LIVE is false; beatapi.io/muse-image-2-prompts must not appear in README.');

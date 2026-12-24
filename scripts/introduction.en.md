@@ -23,7 +23,7 @@
 
 ### Quickstart (`curl`)
 
-Get an API key at [beatapi.io/dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-intro-dashboard) and review full schema in [Muse Image 2 API Docs](https://docs.beatapi.io/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-intro-docs):
+Get an API key at [beatapi.io/dashboard](https://beatapi.io/dashboard?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-intro-dashboard) and review full schema in [Muse Image 2 API Docs](https://beatapi.io/docs/api-reference/image-api/muse-image-2?utm_source=github&utm_medium=readme&utm_campaign=awesome-muse-image-2-prompts&utm_content=en-intro-docs):
 
 ```bash
 curl --request POST \
